@@ -1,0 +1,19 @@
+{
+  "_comment": "Ordens fictícias de exemplo.",
+  "orders": [
+    {
+      "id": 1,
+      "text": "Ordem de exemplo: resumir um documento fictício.",
+      "agentId": "assistente-chefe",
+      "status": "concluida",
+      "response": "Resumo de exemplo entregue."
+    },
+    {
+      "id": 2,
+      "text": "Ordem de exemplo: verificar o espaço livre.",
+      "agentId": "monitor-espaco",
+      "status": "em_andamento",
+      "response": null
+    }
+  ]
+}

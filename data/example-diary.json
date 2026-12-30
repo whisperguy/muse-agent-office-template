@@ -1,0 +1,13 @@
+{
+  "_comment": "Entradas fictícias do diário.",
+  "entries": [
+    {
+      "agentId": "assistente-chefe",
+      "text": "Escritório de exemplo aberto; equipe fictícia a postos."
+    },
+    {
+      "agentId": "monitor-uso",
+      "text": "TV de uso atualizada com dados fictícios de exemplo."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "Skills genéricas de exemplo na estante.",
+  "skills": [
+    {
+      "name": "Organização de notas (exemplo)",
+      "description": "Manual genérico de exemplo para a estante.",
+      "usedBy": "assistente-chefe"
+    },
+    {
+      "name": "Revisão de privacidade (exemplo)",
+      "description": "Checklist genérico antes de publicar qualquer arquivo.",
+      "usedBy": "aprendizado"
+    }
+  ]
+}

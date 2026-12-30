@@ -1,0 +1,12 @@
+{
+  "_comment": "SOMENTE dados fictícios de exemplo. Nenhum número real.",
+  "usage": {
+    "percentUsed": 42,
+    "renewsAt": "AAAA-MM-DD (exemplo)"
+  },
+  "storage": {
+    "freeGb": 80,
+    "totalGb": 100,
+    "label": "80 GB livres de 100 GB (exemplo)"
+  }
+}

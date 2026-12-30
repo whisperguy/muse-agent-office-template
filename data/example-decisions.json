@@ -1,0 +1,21 @@
+{
+  "_comment": "Itens fictícios da fila de aprovação.",
+  "decisions": [
+    {
+      "id": 1,
+      "kind": "aprovacao",
+      "title": "Exemplo: aprovar uma skill nova?",
+      "status": "pendente"
+    },
+    {
+      "id": 2,
+      "kind": "escolha",
+      "title": "Exemplo: escolher o horário da rotina",
+      "options": [
+        "08:00 (exemplo)",
+        "09:00 (exemplo)"
+      ],
+      "status": "pendente"
+    }
+  ]
+}

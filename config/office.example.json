@@ -1,0 +1,32 @@
+{
+  "_comment": "Exemplo fictício. Papéis genéricos; nomes definidos na instalação.",
+  "assistantName": "Assistente (exemplo)",
+  "agents": [
+    {
+      "id": "assistente-chefe",
+      "role": "coordenacao",
+      "label": "Assistente-chefe (exemplo)"
+    },
+    {
+      "id": "monitor-uso",
+      "role": "monitoramento-uso",
+      "label": "[Nome sorteado] - Uso"
+    },
+    {
+      "id": "monitor-espaco",
+      "role": "monitoramento-espaco",
+      "label": "[Nome sorteado] - Espaço"
+    },
+    {
+      "id": "aprendizado",
+      "role": "aprendizado-skills",
+      "label": "Aprendizado (exemplo)"
+    },
+    {
+      "id": "construtor",
+      "role": "construtor-de-apps",
+      "label": "Construtor (exemplo)"
+    }
+  ],
+  "optionalCat": false
+}

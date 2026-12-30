@@ -1,0 +1,41 @@
+# Segredos e ambiente
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*token*
+*secret*
+credentials*
+
+# Bancos de dados e históricos
+*.db
+*.sqlite
+*.sqlite3
+history/
+historico/
+
+# Memória, conversas e documentos pessoais
+memory/
+memoria/
+conversations/
+conversas/
+documents/
+documentos/
+
+# Fotos e capturas de tela
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+screenshots/
+capturas/
+photos/
+fotos/
+
+# Sistema e editores
+.DS_Store
+node_modules/
+__pycache__/
+*.log

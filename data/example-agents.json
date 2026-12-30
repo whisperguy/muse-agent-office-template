@@ -1,0 +1,29 @@
+{
+  "_comment": "Equipe fictícia de exemplo.",
+  "agents": [
+    {
+      "id": "assistente-chefe",
+      "label": "Assistente-chefe (exemplo)",
+      "status": "trabalhando",
+      "statusText": "Coordenando a equipe (exemplo)"
+    },
+    {
+      "id": "monitor-uso",
+      "label": "[Nome sorteado] - Uso",
+      "status": "livre",
+      "statusText": "TV de uso atualizada (exemplo)"
+    },
+    {
+      "id": "monitor-espaco",
+      "label": "[Nome sorteado] - Espaço",
+      "status": "livre",
+      "statusText": "TV de espaço atualizada (exemplo)"
+    },
+    {
+      "id": "aprendizado",
+      "label": "Aprendizado (exemplo)",
+      "status": "aguardando",
+      "statusText": "Aguardando aprovação (exemplo)"
+    }
+  ]
+}

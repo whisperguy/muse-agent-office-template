@@ -1,0 +1,18 @@
+{
+  "_comment": "Exemplo fictício. Valores reais são conectados na instalação, fora do repositório.",
+  "update": {
+    "dailyAt": "09:00 (exemplo)",
+    "manualButton": true
+  },
+  "usageTv": {
+    "shows": [
+      "percentual de uso do plano",
+      "data de renovação"
+    ]
+  },
+  "storageTv": {
+    "shows": [
+      "espaço livre"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "_comment": "Módulos opcionais: todos desligados até o dono ativar na instalação.",
+  "freeGames": false,
+  "reminders": false,
+  "topicResearch": false
+}
