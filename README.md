@@ -16,7 +16,7 @@ diário de atividades.
   (detalhes em `docs/layout.md`).
 - **Agentes** com papéis genéricos e configuráveis (`docs/agents.md`).
 - **TVs de monitoramento**: uma de uso do plano (% + data de renovação) e
-  outra de espaço livre. Atualizam 1x/dia + botão manual. No modelo, só
+  outra de espaço livre. Atualizam no intervalo configurado (ex.: de hora em hora, em silêncio) + botão manual. No modelo, só
   números fictícios (`docs/monitoring-tvs.md`).
 - **Fila de aprovação** obrigatória antes de usar skill nova, publicar
   qualquer coisa, gastar, apagar ou falar com outras pessoas
@@ -27,6 +27,10 @@ diário de atividades.
 - **Balcão de ordens** com roteamento automático para o agente certo,
   telefones nas mesas e diário registrando cada etapa
   (`docs/order-desk.md`).
+- **Fila por agente** (um pedido por vez, em ordem de chegada), barra de
+  progresso por etapa real, vigia de ordem parada com luz vermelha no
+  telefone do chefe e modo manutenção fail-open (`docs/order-desk.md`,
+  `docs/maintenance-mode.md`).
 - **Módulos opcionais desligados** por padrão (`docs/optional-modules.md`).
 
 ## Instalação guiada (resumo)

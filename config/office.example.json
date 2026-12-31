@@ -28,5 +28,21 @@
       "label": "Construtor (exemplo)"
     }
   ],
-  "optionalCat": false
+  "optionalCat": false,
+  "orderQueue": {
+    "perAgentFifo": true,
+    "oneAtATimePerAgent": true,
+    "autoPromoteNext": true,
+    "progressByRealStageOnly": true
+  },
+  "stallWatchdog": {
+    "checkEveryMinutesExample": 5,
+    "stalledAfterMinutesExample": 15,
+    "redLightOnBossPhone": true
+  },
+  "maintenanceMode": {
+    "failOpen": true,
+    "onlyWhenWorkConfirmedStarted": true,
+    "autoOffOnFinishCancelOrStall": true
+  }
 }

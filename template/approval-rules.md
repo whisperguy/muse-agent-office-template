@@ -15,3 +15,7 @@ ou escolher. O desfecho é registrado no diário.
 
 A fila **não substitui** o cartão oficial de aprovação da plataforma:
 ação sensível aprovada na fila ainda exige o cartão oficial.
+
+Ordens grandes seguem a cadeia de aprovação passo a passo: plano e cada
+etapa aprovados em sequência, escolhas travadas antes de delegar,
+pausar/revisar/cancelar por ordem, sem importar código externo.
