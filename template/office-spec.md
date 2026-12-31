@@ -8,9 +8,14 @@ Aplique esta especificação no assistente de quem instalar:
   iluminação por horário, cafezinho, conversas de agentes ociosos e
   gato opcional.
 - Equipe com papéis genéricos configuráveis (ver `agent-roles.md`).
-- TVs atualizam no intervalo configurado (ex.: de hora em hora, em
-  silêncio, sem avisos externos) + botão manual; mostram apenas dados da própria
-  instalação, conectados fora do repositório do modelo.
+- TVs atualizam de hora em hora (intervalo configurável) em silêncio,
+  sem avisos externos, + botão manual que não faz a cena piscar;
+  mostram apenas dados da própria instalação, conectados fora do
+  repositório do modelo.
+- O escritório nasce com uma conversa ligada ao balcão de ordens:
+  pedido no chat (com ou sem anexo) cai na fila de produção seguindo
+  as regras do escritório e o resultado/arquivo volta na conversa
+  (ver `docs/chat-order-desk.md`).
 - Fila de aprovação obrigatória para skill nova, publicação, gasto,
   exclusão e contato com outras pessoas; sensível sempre pelo cartão
   oficial.
@@ -24,6 +29,12 @@ Aplique esta especificação no assistente de quem instalar:
   `docs/maintenance-mode.md`).
 - Layout: cozinha sem móveis empilhados, vasos encostados nas paredes,
   luar azul-prateado fraco nas janelas à noite com luz interna quente,
-  dados novos sem remontar a cena (sem tremida).
+  dados novos sem remontar a cena (sem tremida — inclusive troca de
+  etapa da ordem e botão das TVs), animação do café com cafeteira
+  (espera em frente à máquina, balão de onomatopeia, fumacinha, xícara
+  na mão e só depois ir tomar; um por vez na cafeteira).
+- Vigia de ordem parada verifica **e age** a cada 5 minutos: ordem há
+  ~5 minutos sem sinal de trabalho acende a luz vermelha no telefone do
+  chefe, entra no diário e aciona o chefe para retomar e avisar o dono.
 - Aprovação em cadeia passo a passo para ordens grandes, com escolhas
   travadas antes de delegar e marcador visual sobre o agente responsável.

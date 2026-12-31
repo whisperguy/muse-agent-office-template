@@ -1,6 +1,10 @@
 # Balcão de ordens
 
-- O dono escreve uma ordem no balcão (campo longo, ex.: até 8.000
+- O dono escreve uma ordem no balcão **ou na conversa ligada ao balcão**
+  (ver `chat-order-desk.md`): pedido no chat, com ou sem anexo, cai na
+  mesma fila de produção, sem duplicar ordem que já entrou pelo balcão,
+  e o resultado/arquivo é entregue na conversa.
+- No balcão, o campo é longo (ex.: até 8.000
   caracteres, com contador visível, quebras de linha preservadas e
   aviso ao passar do limite — nunca truncar em silêncio).
 - A ordem é **roteada automaticamente** para o agente certo conforme o
@@ -35,15 +39,21 @@
 - A barra anda **só por etapa real, nunca por relógio**: planejando ao
   começar, trabalhando quando o trabalho estiver rodando de verdade,
   conferindo ao revisar/testar, concluída só ao terminar.
+- **Troca de etapa sem piscada**: mudar a etapa atualiza só a barra e o
+  painel da ordem — nunca remonta a cena, reinicia animações nem move
+  personagens de lugar. O mesmo vale para qualquer atualização de dados
+  (ordens, diário, TVs): entra por cima do estado atual, sem tremida.
 
 ## Vigia de ordem parada
 
-- Uma vigia leve verifica a cada poucos minutos (ex.: 5) as ordens em
-  andamento. Ordem há ~15 minutos sem sinal de trabalho (registro no
-  diário ou progresso real) é marcada como parada: **luz vermelha
-  piscando no telefone do chefe**, registro no diário e retomada pelo
-  chefe avisando o dono. A luz apaga quando a ordem destrava, conclui
-  ou é cancelada. Sem ordem ativa, a vigia não consome plano.
+- Uma vigia leve **verifica e age a cada 5 minutos**: em cada rodada ela
+  confere as ordens em andamento e, se uma estiver há ~5 minutos sem
+  sinal de trabalho (registro no diário ou progresso real), age na hora —
+  marca a ordem como parada, acende a **luz vermelha piscando no
+  telefone do chefe**, registra no diário e aciona o chefe para retomar
+  a ordem e avisar o dono. Não é só um aviso passivo. A luz apaga quando
+  a ordem destrava, conclui ou é cancelada. Sem ordem ativa, a vigia
+  não consome plano.
 - O status exibido de cada agente é **derivado** da fila, das aprovações
   e da manutenção — nunca texto manual que fica preso desatualizado.
 - Ordens que envolvem ações sensíveis param na fila de aprovação e no

@@ -1,5 +1,28 @@
 # Changelog do modelo
 
+## Chat ligado ao balcão e refinamentos de uso (genérico)
+
+- **Chat ligado ao balcão de ordens**: o escritório nasce com uma
+  conversa dedicada; pedido no chat, com ou sem anexo, cai na fila de
+  produção seguindo as regras do escritório (roteamento, fila por
+  agente, diário, etapas reais, aprovações, vigia) e o resultado/arquivo
+  é entregue na conversa, sem duplicar ordem do balcão
+  (`docs/chat-order-desk.md`).
+- **Sem piscada**: troca de etapa da ordem e botão de atualizar das TVs
+  atualizam só o elemento que mudou, sem remontar a cena nem reiniciar
+  animações.
+- **Animação do café com cafeteira**: espera em frente à máquina com
+  balão de onomatopeia e fumacinha, xícara na mão e só depois ir tomar;
+  um por vez na cafeteira, sem empilhar.
+- **Vigia que verifica e age a cada 5 minutos**: ordem há ~5 minutos sem
+  sinal de trabalho acende a luz vermelha no telefone do chefe, entra no
+  diário e aciona o chefe para retomar e avisar o dono.
+- **TVs de hora em hora em silêncio**: só os números mudam, sem avisos
+  em chats externos; botão manual mantido.
+
+Todos os itens são genéricos: nenhum nome, número, rotina, conversa,
+anexo ou dado real de nenhuma instalação faz parte desta atualização.
+
 ## Atualização a partir do uso real (genérica)
 
 - Cozinha reorganizada sem móveis empilhados; vasos de planta

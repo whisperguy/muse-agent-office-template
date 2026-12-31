@@ -10,6 +10,13 @@ Na primeira aplicação do modelo, o assistente pergunta (ver
 5. Fontes de monitoramento da própria pessoa (uso do plano e espaço),
    conectadas fora deste repositório.
 
+O escritório **nasce com uma conversa ligada ao balcão de ordens**
+(criada na instalação, ver `docs/chat-order-desk.md`): pedidos feitos
+nessa conversa, com ou sem anexo, caem na fila de produção seguindo as
+regras do escritório, e o resultado/arquivo é entregue na conversa.
+Testar esse caminho com um pedido fictício antes de considerar a
+instalação pronta.
+
 Os nomes dos dois agentes de monitoramento são **sorteados** na
 instalação (`scripts/draw-monitor-names.js`), gerando as placas
 `[Nome] - Uso` e `[Nome] - Espaço`. Nenhum nome fixo de monitoramento

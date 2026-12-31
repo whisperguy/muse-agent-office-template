@@ -36,13 +36,33 @@
     "progressByRealStageOnly": true
   },
   "stallWatchdog": {
-    "checkEveryMinutesExample": 5,
-    "stalledAfterMinutesExample": 15,
-    "redLightOnBossPhone": true
+    "checkAndActEveryMinutes": 5,
+    "stalledAfterMinutesExample": 5,
+    "redLightOnBossPhone": true,
+    "diaryEntry": true,
+    "bossResumesAndNotifiesOwner": true
   },
   "maintenanceMode": {
     "failOpen": true,
     "onlyWhenWorkConfirmedStarted": true,
     "autoOffOnFinishCancelOrStall": true
+  },
+  "chatOrderDesk": {
+    "createdWithOffice": true,
+    "ordersFromChatEnterProductionQueue": true,
+    "attachmentsFollowOrder": true,
+    "resultAndFilesDeliveredInChat": true,
+    "noDuplicateWithOrderDesk": true
+  },
+  "interface": {
+    "noFlickerOnStageChange": true,
+    "noFlickerOnTvRefreshButton": true,
+    "dataUpdatesWithoutRemountingScene": true
+  },
+  "coffeeAnimation": {
+    "waitAtCoffeeMakerFirst": true,
+    "onomatopoeiaBalloon": true,
+    "steamWhileBrewing": true,
+    "oneAtATimeAtCoffeeMaker": true
   }
 }

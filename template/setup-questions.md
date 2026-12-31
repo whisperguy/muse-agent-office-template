@@ -9,6 +9,9 @@
 5. Quais são as suas fontes de monitoramento de uso e de espaço?
    (conectadas na sua conta, fora do repositório)
 6. Quer o gato opcional passeando pelo escritório?
+7. Qual nome dar à conversa do escritório ligada ao balcão de ordens?
+   (ela é criada junto com o escritório; pedidos nela, com ou sem
+   anexo, caem na fila de produção e o resultado volta nela)
 
 Os nomes dos agentes de monitoramento são sorteados automaticamente na
 instalação; você pode trocar depois se quiser.

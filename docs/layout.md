@@ -16,8 +16,9 @@ Visão de cima (top-down), salas genéricas ligadas por corredores:
   ligação de retorno quando ela é concluída.
 - **Iluminação por horário** — o escritório clareia/escurece conforme a
   hora local configurada na instalação.
-- **Cafezinho** — cantinho decorativo; agentes ociosos podem conversar
-  entre si com falas genéricas.
+- **Cafezinho** — cozinha/cantinho com cafeteira na bancada; agentes
+  ociosos podem conversar entre si com falas genéricas (animação do
+  café abaixo).
 - **Gato opcional** — mascote decorativo que passeia pelas salas; pode
   ser desligado na instalação.
 
@@ -45,4 +46,21 @@ vem da configuração da própria instalação.
   registro é mantido); relógio centralizado na barra superior.
 - **Sem tremida** — dados novos entram sem remontar a cena nem perder
   posições; a iluminação recalcula no máximo 1x/minuto; atualizar a
-  barra de progresso não redesenha o escritório inteiro.
+  barra de progresso, trocar de etapa ou apertar o botão de atualizar
+  das TVs não redesenha nem faz piscar o escritório inteiro — só o
+  elemento que mudou é atualizado, no lugar.
+- **Animação do café** — quem vai tomar café (especialistas e o chefe,
+  na raridade configurada; o mascote não toma café) para **em frente à
+  cafeteira** da bancada, virado para ela sem atravessar o móvel, e
+  espera o café passar (ex.: 2,5–4 segundos). Enquanto passa, a
+  cafeteira mostra **balão de onomatopeia** do funcionamento (ex.:
+  "glub... glub...", "tssss...", "ploc, ploc..." — é o barulho da
+  máquina, não fala do personagem) e **fumacinha** leve subindo (3–4
+  nuvenzinhas em loop). Balão e fumaça só com alguém usando a máquina.
+  Terminou: a xícara aparece na mão e só então o personagem vai ao lugar
+  de tomar, bebe com os balões de fala de sempre (fala só parado, nunca
+  andando) e volta à mesa. **Um por vez na cafeteira**: quem chegar com
+  ela ocupada espera atrás, sem empilhar nem sobrepor; lugar de tomar
+  ocupado usa outro lugar livre. A regra de lotação continua: mais de
+  2 na cozinha, o chefe manda voltar ao trabalho. Partículas leves, sem
+  piscar nem reiniciar a cena.
