@@ -1,5 +1,28 @@
 # Changelog do modelo
 
+## Telefone para ordens fora do balcão e entrega com arquivo (genérico)
+
+- **Telefone do chefe toca para ordem nascida fora do balcão da tela**:
+  ordem vinda da conversa ligada ao balcão (ou de outra porta registrada
+  da instalação) toca o telefone do assistente-chefe igual à ordem do
+  balcão — luz e ondinhas até ele voltar/sentar e atender, balão de
+  atendimento, e depois ele liga para o especialista responsável, que
+  atende e responde. Registro no diário sozinho não substitui o toque.
+- **Ligação de volta ao concluir ou cancelar** também vale para essas
+  ordens, com o mesmo cuidado visual e sem remontar a cena.
+- **Anti-duplicação do toque**: cada ordem/evento toca uma única vez;
+  atualização de dados, nova leitura do painel ou recarregar a tela não
+  fazem o telefone tocar de novo. Ordem aguardando na fila não toca até
+  ser promovida — promovida, toca como ordem nova.
+- **Entrega refinada do balcão com chat**: quando o pedido gera arquivo
+  (imagem, documento ou outro), o arquivo é **anexado de verdade na
+  conversa do escritório**. Texto de resposta na ordem/painel, sozinho,
+  não conta como entrega do arquivo; só concluir como entregue depois
+  do anexo confirmado na conversa.
+
+Todos os itens são genéricos: nenhum nome, número, rotina, conversa,
+anexo ou dado real de nenhuma instalação faz parte desta atualização.
+
 ## Chat ligado ao balcão e refinamentos de uso (genérico)
 
 - **Chat ligado ao balcão de ordens**: o escritório nasce com uma

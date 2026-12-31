@@ -52,7 +52,14 @@
     "ordersFromChatEnterProductionQueue": true,
     "attachmentsFollowOrder": true,
     "resultAndFilesDeliveredInChat": true,
-    "noDuplicateWithOrderDesk": true
+    "generatedFileMustBeAttachedInChat": true,
+    "orderTextAloneIsNotFileDelivery": true,
+    "noDuplicateWithOrderDesk": true,
+    "bossPhoneRingsForChatOrders": true,
+    "bossAnswersSeatedThenCallsSpecialist": true,
+    "returnCallOnCompleteOrCancel": true,
+    "ringOncePerOrderEventNoDuplicateOnRefresh": true,
+    "queuedOrderRingsOnlyWhenPromoted": true
   },
   "interface": {
     "noFlickerOnStageChange": true,

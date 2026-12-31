@@ -31,7 +31,11 @@ diário de atividades.
 - **Chat ligado ao balcão**: o escritório nasce com uma conversa
   dedicada; pedido no chat (com ou sem anexo) cai na fila de produção
   seguindo as regras do escritório e o resultado/arquivo é entregue na
-  conversa (`docs/chat-order-desk.md`).
+  conversa (`docs/chat-order-desk.md`). Ordem vinda do chat toca o
+  telefone do chefe igual à do balcão (ele atende sentado e liga para o
+  especialista; ligação de volta ao concluir/cancelar; cada ordem toca
+  uma única vez), e arquivo gerado é **anexado de verdade** na conversa —
+  resposta só em texto não conta como entrega do arquivo.
 - **Fila por agente** (um pedido por vez, em ordem de chegada), barra de
   progresso por etapa real sem piscada nas trocas de etapa, vigia que
   verifica e age a cada 5 minutos com luz vermelha no telefone do chefe,

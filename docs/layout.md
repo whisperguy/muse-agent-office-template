@@ -12,8 +12,13 @@ Visão de cima (top-down), salas genéricas ligadas por corredores:
   equipe (ver `skills-bookshelf.md`).
 - **Fila de aprovação** — quadro com itens aguardando decisão do dono:
   aprovar, recusar ou escolher uma opção (ver `approval-queue.md`).
-- **Telefones nas mesas** — ligação de ida quando uma ordem é roteada e
-  ligação de retorno quando ela é concluída.
+- **Telefones nas mesas** — ordem de qualquer porta (balcão da tela ou
+  conversa ligada a ele) toca o telefone do chefe com luz e ondinhas até
+  ele voltar/sentar e atender; depois ele liga para o especialista, que
+  atende e responde. Ligação de retorno ao concluir ou cancelar. Cada
+  ordem/evento toca uma única vez (recarregar/atualizar não repete o
+  toque; aguardando na fila só toca ao ser promovida), sem remontar a
+  cena (detalhes em `order-desk.md` e `chat-order-desk.md`).
 - **Iluminação por horário** — o escritório clareia/escurece conforme a
   hora local configurada na instalação.
 - **Cafezinho** — cozinha/cantinho com cafeteira na bancada; agentes

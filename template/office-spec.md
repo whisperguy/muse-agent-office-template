@@ -16,6 +16,16 @@ Aplique esta especificação no assistente de quem instalar:
   pedido no chat (com ou sem anexo) cai na fila de produção seguindo
   as regras do escritório e o resultado/arquivo volta na conversa
   (ver `docs/chat-order-desk.md`).
+- Telefone para ordem nascida fora do balcão da tela: ordem vinda do
+  chat toca o telefone do assistente-chefe igual à do balcão (luz e
+  ondinhas até ele voltar/sentar e atender, balão de atendimento, depois
+  ele liga para o especialista, que atende e responde), com ligação de
+  volta ao concluir/cancelar e anti-duplicação (cada ordem/evento toca
+  uma vez; atualizar/recarregar não repete; aguardando só toca ao ser
+  promovida), sem piscar nem remontar a cena.
+- Entrega refinada: quando o pedido gera arquivo, o arquivo é anexado de
+  verdade na conversa do escritório; texto de resposta da ordem, sozinho,
+  não conta como entrega do arquivo.
 - Fila de aprovação obrigatória para skill nova, publicação, gasto,
   exclusão e contato com outras pessoas; sensível sempre pelo cartão
   oficial.

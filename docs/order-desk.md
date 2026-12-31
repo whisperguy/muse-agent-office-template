@@ -13,11 +13,26 @@
   siglas só contam em maiúsculas ou em frases claras. Assunto genérico
   ou sem correspondência fica com o assistente-chefe, que decide ou
   repassa registrando no diário — nunca cai num especialista por padrão.
+- **Telefone toca para toda ordem, venha de onde vier**: ordem do balcão
+  da tela e ordem nascida fora dele (conversa ligada ao balcão ou outra
+  porta registrada) tocam o telefone do assistente-chefe do mesmo jeito
+  — luz e ondinhas até ele voltar/sentar e atender, balão de atendimento,
+  e depois ele liga para o especialista responsável, que atende e
+  responde. Registrar no diário que a ordem chegou não substitui o toque.
 - O telefone da mesa do agente toca (ligação de ida) quando ele recebe
   a ordem; telefone tocando com o dono da mesa ausente continua tocando
   até ele voltar, sentar e atender.
-- Ao concluir, o agente faz a **ligação de retorno** e a resposta fica
-  registrada na ordem, destacada no painel.
+- Ao concluir **ou cancelar**, o agente faz a **ligação de retorno** e a
+  resposta fica registrada na ordem, destacada no painel — vale também
+  para ordem vinda do chat.
+- **Anti-duplicação do toque**: cada ordem/evento toca uma única vez;
+  atualizar dados, reler o painel ou recarregar a tela não repetem o
+  toque, e a mesma ordem não entra duas vezes por portas diferentes.
+  Ordem aguardando na fila não toca até ser promovida; promovida, toca
+  como ordem nova. Nada disso pisca nem remonta a cena.
+- **Entrega com arquivo**: quando a ordem gera arquivo, ele é anexado de
+  verdade na conversa do escritório; texto de resposta na ordem/painel,
+  sozinho, não conta como entrega do arquivo (ver `chat-order-desk.md`).
 - Cada etapa entra no **diário** do escritório.
 
 ## Fila por agente

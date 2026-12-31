@@ -11,7 +11,9 @@
 6. Quer o gato opcional passeando pelo escritório?
 7. Qual nome dar à conversa do escritório ligada ao balcão de ordens?
    (ela é criada junto com o escritório; pedidos nela, com ou sem
-   anexo, caem na fila de produção e o resultado volta nela)
+   anexo, caem na fila de produção, tocam o telefone do chefe igual aos
+   do balcão e o resultado volta nela — arquivo gerado, anexado de
+   verdade na conversa)
 
 Os nomes dos agentes de monitoramento são sorteados automaticamente na
 instalação; você pode trocar depois se quiser.
