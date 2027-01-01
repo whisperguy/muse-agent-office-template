@@ -246,6 +246,6 @@ privacidade e `node scripts/privacy-check.js` limpo em toda mudança.
 
 ## Licença
 
-Ver [`LICENSE.md`](LICENSE.md). Enquanto o dono do repositório não
-confirmar o texto final da licença, considere todos os direitos
-reservados.
+Este modelo é publicado sob a **licença MIT** — ver
+[`LICENSE.md`](LICENSE.md). Qualquer pessoa pode usar, copiar e
+modificar, mantendo o aviso de copyright e o texto da licença.

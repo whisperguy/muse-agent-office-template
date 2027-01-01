@@ -1,5 +1,15 @@
 # Changelog do modelo
 
+## Licença MIT para publicação (genérico)
+
+- **`LICENSE.md`**: o rascunho "todos os direitos reservados" foi
+  substituído pelo texto da **licença MIT**, por escolha do dono do
+  repositório após a revisão final de privacidade. A seção de licença
+  do README foi atualizada para acompanhar.
+- Nenhuma regra do escritório mudou e nenhum dado real entrou: o
+  modelo continua genérico e fictício, com módulos opcionais
+  desligados e nomes de monitoramento sorteados a cada instalação.
+
 ## Organização para publicação: README explicativo, índice e contribuição (genérico)
 
 - **README reorganizado** para quem chega de fora: sumário, "para quem
