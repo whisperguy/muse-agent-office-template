@@ -9,52 +9,93 @@ diário de atividades.
 > são fictícios e rotulados como exemplo. Nenhum dado real de nenhuma
 > pessoa, conta ou instalação faz parte dele.
 
+## Sumário
+
+- [Para quem é (e o que este modelo não é)](#para-quem-é-e-o-que-este-modelo-não-é)
+- [O que tem no escritório](#o-que-tem-no-escritório)
+- [Como instalar (começa pelo seu MUSE)](#como-instalar-começa-pelo-seu-muse)
+- [Mapa do repositório](#mapa-do-repositório)
+- [Índice da documentação](#índice-da-documentação)
+- [Privacidade e segurança](#privacidade-e-segurança)
+- [Perguntas frequentes](#perguntas-frequentes)
+- [Contribuir](#contribuir)
+- [Licença](#licença)
+
+## Para quem é (e o que este modelo não é)
+
+**Para quem é:** para quem usa um assistente de IA (MUSE) e quer
+*enxergar* o trabalho dele como uma equipe: quem está fazendo o quê,
+o que está esperando aprovação, o que já foi entregue e o que travou —
+numa cena pixel art, em vez de uma lista de logs.
+
+**O que este modelo não é:**
+
+- Não é um programa que você baixa e executa sozinho. É uma
+  **especificação + documentação** que o seu próprio assistente lê e
+  aplica na sua conta, com o seu plano aprovado antes de construir
+  qualquer coisa (ver [Como instalar](#como-instalar-começa-pelo-seu-muse)).
+- Não contém dados de nenhuma instalação real: nomes, números,
+  rotinas e exemplos são fictícios.
+- Não substitui as aprovações oficiais da plataforma. Gastar, apagar,
+  publicar, falar com outras pessoas ou conectar contas continua
+  exigindo o cartão oficial de aprovação — o escritório só organiza
+  o pedido, nunca autoriza por conta própria.
+- Não liga rotinas escondido: módulos opcionais e monitoramentos
+  nascem **desligados** e só ativam com o dono pedindo.
+
 ## O que tem no escritório
 
 - **Layout** em salas: sala do assistente-chefe, sala de monitoramento com
   2 TVs, balcão de ordens, estante de skills e fila de aprovação
-  (detalhes em `docs/layout.md`).
-- **Agentes** com papéis genéricos e configuráveis (`docs/agents.md`).
+  (detalhes em [`docs/layout.md`](docs/layout.md)).
+- **Agentes** com papéis genéricos e configuráveis
+  ([`docs/agents.md`](docs/agents.md)).
 - **TVs de monitoramento**: uma de uso do plano (% + data de renovação) e
   outra de espaço livre. Atualizam de hora em hora em silêncio + botão
   manual sem piscar a cena. No modelo, só números fictícios
-  (`docs/monitoring-tvs.md`).
+  ([`docs/monitoring-tvs.md`](docs/monitoring-tvs.md)).
 - **Fila de aprovação** obrigatória antes de usar skill nova, publicar
   qualquer coisa, gastar, apagar ou falar com outras pessoas
-  (`docs/approval-queue.md`).
+  ([`docs/approval-queue.md`](docs/approval-queue.md)).
 - **Estante de skills** com agente de aprendizado que propõe no máximo
   1 skill/dia, sempre com revisão e aprovação do dono antes do uso
-  (`docs/skills-bookshelf.md`).
+  ([`docs/skills-bookshelf.md`](docs/skills-bookshelf.md)).
 - **Balcão de ordens** com roteamento automático para o agente certo,
   telefones nas mesas e diário registrando cada etapa
-  (`docs/order-desk.md`).
+  ([`docs/order-desk.md`](docs/order-desk.md)).
 - **Chat ligado ao balcão**: o escritório nasce com uma conversa
   dedicada; pedido no chat (com ou sem anexo) cai na fila de produção
   seguindo as regras do escritório e o resultado volta na conversa
-  (`docs/chat-order-desk.md`). Ordem vinda do chat toca o
-  telefone do chefe igual à do balcão (ele atende sentado e liga para o
-  especialista; ligação de volta ao concluir/cancelar; cada ordem toca
-  uma única vez).
+  ([`docs/chat-order-desk.md`](docs/chat-order-desk.md)). Ordem vinda do
+  chat toca o telefone do chefe igual à do balcão (ele atende sentado e
+  liga para o especialista; ligação de volta ao concluir/cancelar; cada
+  ordem toca uma única vez).
 - **Caixa de entregas 📦**: arquivo gerado por uma ordem é depositado
   pela equipe, antes de concluir, numa caixa dentro do próprio
   escritório (botão com selo de entregas novas, hoje + histórico,
-  prévia/player, 👁 Ver grande em tela cheia no próprio escritório, Baixar forçado com nome certo e aviso se falhar, excluir) — o dono não caça arquivo na
-  galeria nem depende de anexo no chat, e resposta só em texto não
-  conta como entrega do arquivo (`docs/delivery-box.md`).
+  prévia/player, 👁 Ver grande em tela cheia no próprio escritório,
+  Baixar forçado com nome certo e aviso se falhar, excluir) — o dono não
+  caça arquivo na galeria nem depende de anexo no chat, e resposta só em
+  texto não conta como entrega do arquivo
+  ([`docs/delivery-box.md`](docs/delivery-box.md)).
 - **Fila por agente** (um pedido por vez, em ordem de chegada), barra de
   progresso por etapa real sem piscada nas trocas de etapa, vigia que
   verifica e age a cada 5 minutos com luz vermelha no telefone do chefe,
   animação do café com cafeteira e modo manutenção fail-open
-  (`docs/order-desk.md`, `docs/layout.md`, `docs/maintenance-mode.md`).
+  ([`docs/order-desk.md`](docs/order-desk.md),
+  [`docs/layout.md`](docs/layout.md),
+  [`docs/maintenance-mode.md`](docs/maintenance-mode.md)).
 - **Iluminação noturna** com luar azul-prateado visível de verdade nas
   janelas e luz quente interna que não apaga os feixes da lua — sem
-  luminárias de chão (`docs/layout.md`).
+  luminárias de chão ([`docs/layout.md`](docs/layout.md)).
 - **Fila de atenção ⚠️**: botão lateral com selo listando por urgência
   aprovações, perguntas travando ordem, ordens paradas e falhas —
   derivado do estado real, resolvido some sozinho, vazia mostra "tudo
   certo por aqui"; e **plaquinha de ação atual na mesa** só com passo
-  real registrado no diário, nunca inventada (`docs/attention-queue.md`).
-- **Módulos opcionais desligados** por padrão (`docs/optional-modules.md`).
+  real registrado no diário, nunca inventada
+  ([`docs/attention-queue.md`](docs/attention-queue.md)).
+- **Módulos opcionais desligados** por padrão
+  ([`docs/optional-modules.md`](docs/optional-modules.md)).
 
 ## Como instalar (começa pelo seu MUSE)
 
@@ -107,24 +148,104 @@ o plano. O repositório é referência; quem manda sou eu.
 
 As fontes de monitoramento são as **da própria pessoa**, conectadas
 fora deste repositório, e o escritório nasce com a conversa ligada ao
-balcão de ordens (`docs/chat-order-desk.md`).
+balcão de ordens ([`docs/chat-order-desk.md`](docs/chat-order-desk.md)).
 
-## Privacidade (resumo)
+## Mapa do repositório
 
-- Repositório **privado por padrão**; tornar público exige aprovação
-  separada do dono, depois de revisar `docs/privacy-checklist.md`.
+| Pasta / arquivo | O que é |
+| --- | --- |
+| `README.md` | Esta apresentação: o que é, como instalar, mapa e FAQ. |
+| `CHANGELOG.md` | Histórico de mudanças do modelo, em linguagem simples. |
+| `LICENSE.md` | Licença de uso (ver [Licença](#licença)). |
+| `CONTRIBUTING.md` | Como sugerir melhoria sem vazar dado pessoal. |
+| `docs/` | Documentação de cada parte do escritório — comece por [`docs/README.md`](docs/README.md). |
+| `template/` | Especificação aplicável na instalação e papéis genéricos dos agentes. |
+| `config/` | Exemplos fictícios de configuração (módulos, monitoramento, escritório). |
+| `data/` | Dados fictícios de exemplo (agentes, ordens, diário, decisões, skills, monitoramento). |
+| `assets/` | Artes pixel genéricas de exemplo. |
+| `scripts/` | Sorteio de nomes dos agentes de monitoramento e checagem de privacidade. |
+| `.env.example` | Só **nomes** de variáveis, sempre vazias. Nunca valores reais. |
+| `.gitignore` | Travas contra segredo, histórico, memória e foto pessoal entrarem no repo. |
+| `.github/` | Modelos de issue e de pull request, com checklist de privacidade. |
+
+## Índice da documentação
+
+A lista completa, agrupada por assunto, está em
+[`docs/README.md`](docs/README.md). Os atalhos mais usados:
+
+- **Instalar:** [`docs/installation.md`](docs/installation.md) ·
+  [`template/setup-questions.md`](template/setup-questions.md) ·
+  [`template/office-spec.md`](template/office-spec.md)
+- **Trabalhar no escritório:** [`docs/order-desk.md`](docs/order-desk.md) ·
+  [`docs/chat-order-desk.md`](docs/chat-order-desk.md) ·
+  [`docs/delivery-box.md`](docs/delivery-box.md) ·
+  [`docs/attention-queue.md`](docs/attention-queue.md) ·
+  [`docs/approval-queue.md`](docs/approval-queue.md)
+- **Equipe e ambiente:** [`docs/agents.md`](docs/agents.md) ·
+  [`docs/layout.md`](docs/layout.md) ·
+  [`docs/monitoring-tvs.md`](docs/monitoring-tvs.md) ·
+  [`docs/skills-bookshelf.md`](docs/skills-bookshelf.md) ·
+  [`docs/maintenance-mode.md`](docs/maintenance-mode.md) ·
+  [`docs/optional-modules.md`](docs/optional-modules.md)
+- **Privacidade e segurança:** [`docs/privacy-checklist.md`](docs/privacy-checklist.md) ·
+  [`docs/security.md`](docs/security.md)
+
+## Privacidade e segurança
+
+- Este modelo só contém material **genérico e fictício**. A instalação
+  de cada pessoa nasce **privada**; tornar qualquer cópia pública exige
+  aprovação separada do dono, depois de revisar
+  [`docs/privacy-checklist.md`](docs/privacy-checklist.md).
 - Nenhum token, dado pessoal, conversa, memória, foto ou captura real
-  entra aqui. `.gitignore` e `scripts/privacy-check.js` são as travas.
+  entra aqui. `.gitignore` e `scripts/privacy-check.js` são as travas —
+  rode `node scripts/privacy-check.js` antes de enviar qualquer mudança.
 - `.env.example` contém só nomes de variáveis vazias.
 - Ações sensíveis (gastar, apagar, publicar, falar com outras pessoas,
   conectar contas) sempre passam pelo cartão oficial de aprovação da
   plataforma — o escritório nunca substitui isso.
+- Ao abrir issue ou pull request, **nunca cole** token, conversa,
+  captura de tela real ou dado pessoal (ver `CONTRIBUTING.md`).
 
-## Estrutura
+## Perguntas frequentes
 
-- `docs/` — documentação de cada parte do escritório.
-- `template/` — especificação aplicável e papéis genéricos.
-- `config/` e `data/` — exemplos fictícios de configuração e dados.
-- `assets/` — artes pixel genéricas de exemplo.
-- `scripts/` — sorteio de nomes dos agentes de monitoramento e
-  checagem de privacidade.
+**Preciso saber programar para instalar?**
+Não. Você cola o texto pronto no seu MUSE e ele conduz o processo:
+inventário, plano para você aprovar e instalação em etapas com teste
+em cada uma.
+
+**O escritório vem com rotinas ligadas gastando meu plano?**
+Não. Módulos opcionais, monitoramentos e vigia nascem desligados; o
+plano de instalação diz o que fica desligado e o consumo estimado
+antes de você aprovar.
+
+**Os nomes dos agentes são fixos?**
+Não. Papéis são genéricos e configuráveis; os nomes dos agentes de
+monitoramento são **sorteados** a cada instalação
+(`scripts/draw-monitor-names.js`), para nenhuma instalação nascer com
+nome de outra pessoa.
+
+**E se eu já tiver conversas, rotinas e skills na conta?**
+O inventário (etapa 1) levanta o que já existe para reaproveitar sem
+duplicar nem sobrescrever. Nada é criado antes do plano aprovado.
+
+**Posso mudar layout, equipe e regras depois?**
+Pode — quem manda é você. Atualizações do modelo chegam por lista de
+diferenças e só entram com a sua aprovação, preservando nomes, equipe
+e dados.
+
+**Onde fica o arquivo que uma ordem gera?**
+Na caixa de entregas 📦 dentro do próprio escritório, depositado pela
+equipe antes de concluir a ordem — sem caçar na galeria nem depender
+de anexo no chat ([`docs/delivery-box.md`](docs/delivery-box.md)).
+
+## Contribuir
+
+Sugestões e correções são bem-vindas seguindo
+[`CONTRIBUTING.md`](CONTRIBUTING.md): nada de dado real, checklist de
+privacidade e `node scripts/privacy-check.js` limpo em toda mudança.
+
+## Licença
+
+Ver [`LICENSE.md`](LICENSE.md). Enquanto o dono do repositório não
+confirmar o texto final da licença, considere todos os direitos
+reservados.

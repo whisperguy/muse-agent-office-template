@@ -1,5 +1,28 @@
 # Changelog do modelo
 
+## Organização para publicação: README explicativo, índice e contribuição (genérico)
+
+- **README reorganizado** para quem chega de fora: sumário, "para quem
+  é (e o que este modelo não é)", mapa completo do repositório, índice
+  da documentação, perguntas frequentes e links clicáveis para cada
+  documento. O texto pronto de instalação e o fluxo em 8 passos
+  continuam iguais.
+- **Novo `docs/README.md`**: índice da documentação agrupado por
+  assunto (começar, trabalhar no escritório, equipe e ambiente,
+  privacidade e segurança, papéis do modelo).
+- **Novo `CONTRIBUTING.md` e modelos de issue**
+  (`.github/ISSUE_TEMPLATE/`): como sugerir melhoria sem vazar dado
+  pessoal, com `node scripts/privacy-check.js` obrigatório.
+- Nenhuma regra do escritório mudou: módulos opcionais desligados,
+  nomes de monitoramento sorteados, fila de aprovação e cartão oficial
+  para ação sensível continuam como estavam.
+- Publicação continua dependendo de aprovação separada do dono, após
+  revisão final de privacidade e confirmação da licença
+  (`LICENSE.md`).
+
+Todos os itens são genéricos: nenhum nome, número, rotina, conversa,
+anexo ou dado real de nenhuma instalação faz parte desta atualização.
+
 ## Novo fluxo de instalação: descoberta pelo repositório, inventário e plano aprovado (genérico)
 
 - **Ponto de partida**: a instalação começa quando o usuário pede ao
