@@ -79,3 +79,16 @@
   cartão oficial antes de executar.
 - Toda modificação aplicada no escritório é avisada ao dono na conversa
   do escritório, venha o pedido de onde vier.
+
+## Fila de atenção e ação atual
+
+- Botão **⚠️ ATENÇÃO** (padrão dos botões laterais, selo de quantidade)
+  abre janela por urgência com aprovações pendentes, perguntas travando
+  ordem, ordens paradas e falhas registradas — tudo derivado do estado
+  real, sem inventar itens; clicar leva à decisão/agente, resolvido sai
+  sozinho, vazia mostra "tudo certo por aqui"
+  (ver `attention-queue.md`).
+- **Plaquinha de ação atual na mesa** só quando há passo real
+  registrado no diário da ordem em andamento (ícone + passo; arquivo
+  como folhinha). Ocioso: nenhuma plaquinha. Terminou: some. Nunca
+  inventar ação; troca sem piscar nem remontar a cena.

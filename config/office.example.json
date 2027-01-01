@@ -83,7 +83,13 @@
     "teamDepositsBeforeCompletingOrder": true,
     "maxFileSizeMbExample": 10,
     "failedDepositReportedAsUnavailableNeverFaked": true,
-    "removableModule": true
+    "removableModule": true,
+    "viewLargeFullscreenInsideOffice": true,
+    "thumbnailAlsoOpensLarge": true,
+    "videoAudioWithPlayerCloseXEscOrOutsideClick": true,
+    "noInventedExternalGalleryRoute": true,
+    "downloadFetchesAndForcesWithCorrectName": true,
+    "downloadFailureShowsOnScreenWarningNeverSilent": true
   },
   "nightLighting": {
     "moonBeamsClearlyVisible": true,
@@ -94,5 +100,23 @@
     "warmGlowOnWorkingDesks": true,
     "pendantOverKitchenTable": true,
     "warmLightMustNotEraseMoonBeams": true
+  },
+  "attentionQueue": {
+    "buttonBesideTasksDiaryDeliveries": true,
+    "countBadge": true,
+    "sortedByUrgency": true,
+    "includesPendingApprovalsBlockingQuestionsStalledOrdersAndFailures": true,
+    "derivedFromRealStateNeverInvented": true,
+    "clickGoesToDecisionOrAgent": true,
+    "resolvedItemsDisappear": true,
+    "emptyShowsAllClear": true
+  },
+  "currentActionPlaque": {
+    "onlyWithRealDiaryStepOfRunningOrder": true,
+    "iconPlusStepFileAsPaperOnDesk": true,
+    "idleShowsNothing": true,
+    "disappearsWhenDone": true,
+    "neverInventedNoFillerText": true,
+    "noFlickerOnChange": true
   }
 }

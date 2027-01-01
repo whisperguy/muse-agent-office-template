@@ -56,3 +56,17 @@ Aplique esta especificação no assistente de quem instalar:
   chefe, entra no diário e aciona o chefe para retomar e avisar o dono.
 - Aprovação em cadeia passo a passo para ordens grandes, com escolhas
   travadas antes de delegar e marcador visual sobre o agente responsável.
+
+- Fila de atenção ⚠️: botão lateral com selo, janela por urgência
+  (aprovações, perguntas travando ordem, ordens paradas, falhas)
+  derivada do estado real; clicar leva à decisão/agente, resolvido sai
+  sozinho, vazia mostra "tudo certo por aqui" (ver
+  `docs/attention-queue.md`).
+- Ação atual na mesa: plaquinha (ícone + passo, arquivo como folhinha)
+  só com passo real registrado no diário da ordem em andamento; ocioso
+  não mostra nada, terminou some, nunca inventar, sem piscar.
+- Caixa de entregas abre/baixa de verdade: "👁 Ver grande" em tela
+  cheia dentro do escritório (miniatura também; vídeo/áudio com player;
+  X/Esc/clique fora fecha), sem inventar rota para galeria externa;
+  Baixar busca o arquivo, força download com nome certo e avisa na
+  tela se falhar — nunca botão mudo (ver `docs/delivery-box.md`).

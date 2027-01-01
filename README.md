@@ -38,7 +38,7 @@ diário de atividades.
 - **Caixa de entregas 📦**: arquivo gerado por uma ordem é depositado
   pela equipe, antes de concluir, numa caixa dentro do próprio
   escritório (botão com selo de entregas novas, hoje + histórico,
-  prévia/player, abrir/baixar/excluir) — o dono não caça arquivo na
+  prévia/player, 👁 Ver grande em tela cheia no próprio escritório, Baixar forçado com nome certo e aviso se falhar, excluir) — o dono não caça arquivo na
   galeria nem depende de anexo no chat, e resposta só em texto não
   conta como entrega do arquivo (`docs/delivery-box.md`).
 - **Fila por agente** (um pedido por vez, em ordem de chegada), barra de
@@ -49,6 +49,11 @@ diário de atividades.
 - **Iluminação noturna** com luar azul-prateado visível de verdade nas
   janelas e luz quente interna que não apaga os feixes da lua — sem
   luminárias de chão (`docs/layout.md`).
+- **Fila de atenção ⚠️**: botão lateral com selo listando por urgência
+  aprovações, perguntas travando ordem, ordens paradas e falhas —
+  derivado do estado real, resolvido some sozinho, vazia mostra "tudo
+  certo por aqui"; e **plaquinha de ação atual na mesa** só com passo
+  real registrado no diário, nunca inventada (`docs/attention-queue.md`).
 - **Módulos opcionais desligados** por padrão (`docs/optional-modules.md`).
 
 ## Instalação guiada (resumo)

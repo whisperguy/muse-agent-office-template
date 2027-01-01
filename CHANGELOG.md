@@ -1,5 +1,34 @@
 # Changelog do modelo
 
+## Fila de atenção, ação atual na mesa e caixa que abre/baixa de verdade (genérico)
+
+- **Fila de atenção ⚠️** (`docs/attention-queue.md`): botão no mesmo
+  padrão dos botões laterais (tarefas concluídas, diário, entregas), com
+  selo de quantidade. A janela lista por urgência tudo que precisa do
+  dono — aprovações pendentes, perguntas travando ordem, ordens paradas
+  (vigia) e falhas registradas (ex.: depósito na caixa que falhou) —
+  derivado do estado real já existente, sem inventar itens. Clicar num
+  item leva direto à decisão/agente; item resolvido sai sozinho; lista
+  vazia mostra "tudo certo por aqui".
+- **Ação atual na mesa**: plaquinha/balão sobre a mesa **só** quando há
+  passo real registrado no diário da ordem em andamento (ícone + passo;
+  arquivo envolvido como folhinha na mesa). Agente ocioso não mostra
+  nada (só as animações de conversa/café/passeio); terminou, a
+  plaquinha some. Nunca inventar ação nem texto de preenchimento; troca
+  sem piscar nem remontar a cena.
+- **Caixa de entregas: Ver grande + Baixar de verdade**
+  (`docs/delivery-box.md`): link simples para o arquivo guardado pode
+  ser ignorado no PC e recusado no celular. O "Abrir" vira
+  **"👁 Ver grande"**: imagem em tela cheia dentro do próprio
+  escritório (miniatura também abre; vídeo/áudio com player; fecha no
+  X, Esc ou clique fora) — sem inventar rota para galeria externa que
+  a plataforma não oferece. O **Baixar** busca o arquivo e força o
+  download com o nome certo, com aviso na tela se falhar — nunca botão
+  mudo; caminho alternativo do celular mantido como reserva.
+
+Todos os itens são genéricos: nenhum nome, número, rotina, conversa,
+anexo ou dado real de nenhuma instalação faz parte desta atualização.
+
 ## Caixa de entregas, luar visível e novo plano de iluminação (genérico)
 
 - **Caixa de entregas 📦** (`docs/delivery-box.md`): botão junto a

@@ -42,3 +42,17 @@ pode ser retirado depois sem quebrar o resto.
   repositório do modelo nem é publicado; vale o checklist de
   privacidade. A caixa guarda arquivos da própria instalação, fora
   deste repositório.
+
+## Abrir e baixar de verdade (aprendido em uso)
+
+- Link simples para o arquivo guardado pode não fazer nada no PC e ser
+  recusado no celular ("não pode abrir o arquivo"). Não inventar rota
+  para galeria externa que a plataforma não oferece.
+- O botão de abrir vira **"👁 Ver grande"**: abre a imagem em **tela
+  cheia dentro do próprio escritório** (a miniatura também abre);
+  vídeo/áudio com player; fecha no **X, Esc ou clique fora**.
+- O **Baixar** busca o arquivo e **força o download com o nome certo**,
+  com **aviso na tela se falhar** — nunca botão mudo. Manter o caminho
+  que já funciona no celular como reserva.
+- Conferir nos dois: no PC, Ver grande abre e Baixar baixa de verdade;
+  no celular, Ver grande mostra sem erro e Baixar segue funcionando.

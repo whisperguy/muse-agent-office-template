@@ -82,3 +82,15 @@ vem da configuração da própria instalação.
   ocupado usa outro lugar livre. A regra de lotação continua: mais de
   2 na cozinha, o chefe manda voltar ao trabalho. Partículas leves, sem
   piscar nem reiniciar a cena.
+
+- **Fila de atenção e ação atual** — botão ⚠️ ATENÇÃO à esquerda, com
+  selo e janela por urgência derivada do estado real (aprovações,
+  perguntas travando ordem, ordens paradas, falhas); resolvido some
+  sozinho e fila vazia mostra "tudo certo por aqui". Plaquinha de ação
+  atual sobre a mesa só com passo real registrado no diário da ordem
+  em andamento (ícone + passo, arquivo como folhinha); ocioso não
+  mostra nada, terminou some, sem piscar (ver `attention-queue.md`).
+- **Caixa que abre/baixa de verdade** — "👁 Ver grande" em tela cheia
+  dentro do escritório em vez de link simples que o PC ignora e o
+  celular recusa; Baixar busca o arquivo, força o download com o nome
+  certo e avisa na tela se falhar (ver `delivery-box.md`).
