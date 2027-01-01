@@ -1,5 +1,21 @@
 # Changelog do modelo
 
+## Galeria de ilustrações: eventos, animações e fluxo (genérico)
+
+- **8 ilustrações SVG originais novas em `assets/`**: visão geral do
+  escritório, telefone da ordem sendo repassada ao especialista, fluxo
+  de vida de uma ordem (com barra por etapa real), fila de aprovação,
+  caixa de entregas, TVs de monitoramento (números fictícios), pausa
+  para o café animada e noite com luar animado.
+- **README com galeria** "Veja o escritório em ação": imagem de
+  abertura e tabela explicando cada evento/animação, deixando a
+  apresentação mais explicativa para quem chega de fora.
+- **`assets/README.md` virou catálogo**: lista cada ilustração, o que
+  ela mostra e as regras para adicionar novas.
+- Privacidade mantida: são desenhos genéricos, **não capturas de tela
+  de instalação real** — nenhum nome, número, rotina ou dado real de
+  nenhuma instalação aparece nas imagens.
+
 ## Licença MIT para publicação (genérico)
 
 - **`LICENSE.md`**: o rascunho "todos os direitos reservados" foi

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Cartão de aprovação aguardando decisão do dono">
+<title>Cartão de aprovação aguardando decisão do dono</title>
+
+<style>
+ text{font-family:ui-monospace,Menlo,Consolas,monospace}
+ .cap{font-size:19px;fill:#cfd6e4}
+ .ttl{font-size:25px;font-weight:bold;fill:#f2f5fb}
+ .lbl{font-size:15px;fill:#aeb9cf}
+ .sm{font-size:13px;fill:#8fa0bd}
+ @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+ @keyframes ring{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+ @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:.15}}
+ @keyframes steam{0%{transform:translateY(0) scale(.7);opacity:0}35%{opacity:.85}100%{transform:translateY(-46px) scale(1.25);opacity:0}}
+ @keyframes pulse{0%,100%{opacity:.32}50%{opacity:.55}}
+ @keyframes walk{0%,100%{transform:translateX(0)}50%{transform:translateX(26px)}}
+ @keyframes grow{0%{transform:scaleX(.08)}70%{transform:scaleX(1)}100%{transform:scaleX(1)}}
+ @keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+ .bob{animation:bob 1.6s ease-in-out infinite}
+ .ring{transform-origin:center;transform-box:fill-box;animation:ring .28s ease-in-out infinite}
+ .blink{animation:blink 1.1s steps(1) infinite}
+ .steam{animation:steam 2.4s ease-out infinite}
+ .pulse{animation:pulse 3.6s ease-in-out infinite}
+ .walk{animation:walk 3.2s ease-in-out infinite}
+ .grow{transform-origin:left center;transform-box:fill-box;animation:grow 4s ease-in-out infinite}
+ .tw{animation:twinkle 2.2s ease-in-out infinite}
+ @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="960" height="540" fill="#232a3a"/><rect y="430" width="960" height="110" fill="#2e3850"/><rect x="0" y="430" width="4" height="110" fill="#000" opacity=".12"/><rect x="120" y="430" width="4" height="110" fill="#000" opacity=".12"/><rect x="240" y="430" width="4" height="110" fill="#000" opacity=".12"/><rect x="360" y="430" width="4" height="110" fill="#000" opacity=".12"/><rect x="480" y="430" width="4" height="110" fill="#000" opacity=".12"/><rect x="600" y="430" width="4" height="110" fill="#000" opacity=".12"/><rect x="720" y="430" width="4" height="110" fill="#000" opacity=".12"/><rect x="840" y="430" width="4" height="110" fill="#000" opacity=".12"/><text x="480" y="64" text-anchor="middle" class="ttl">Fila de aprovação ⚠️</text><g class="walk" transform="translate(180,444) scale(1)">
+ <rect x="-11" y="-34" width="9" height="34" fill="#33415e"/><rect x="3" y="-34" width="9" height="34" fill="#33415e"/>
+ <rect x="-13" y="-4" width="12" height="5" fill="#1b1f2a"/><rect x="2" y="-4" width="12" height="5" fill="#1b1f2a"/>
+ <rect x="-16" y="-72" width="33" height="40" fill="#9a5ae0"/>
+ <rect x="-22" y="-70" width="7" height="30" fill="#9a5ae0"/><rect x="16" y="-70" width="7" height="30" fill="#9a5ae0"/>
+ <rect x="-22" y="-42" width="7" height="8" fill="#f0c297"/><rect x="16" y="-42" width="7" height="8" fill="#f0c297"/>
+ <rect x="-13" y="-98" width="27" height="27" fill="#f0c297"/>
+ <rect x="-13" y="-102" width="27" height="10" fill="#5a3a1c"/>
+ <rect x="-7" y="-86" width="4" height="5" fill="#222"/><rect x="5" y="-86" width="4" height="5" fill="#222"/>
+ <rect x="-3" y="-77" width="8" height="3" fill="#b06a4a"/></g><g class="bob"><rect x="96" y="210" width="120" height="42" rx="10" fill="#f2f5fb"/>
+ <path d="M122 252 l6 16 l14 -16 z" fill="#f2f5fb"/>
+ <text x="156" y="238" text-anchor="middle" font-size="17" font-weight="bold" fill="#232a3a">posso?</text></g><rect x="360" y="110" width="420" height="290" rx="16" fill="#f2f5fb"/><rect x="360" y="110" width="420" height="52" rx="16" fill="#39466b"/><text x="570" y="145" text-anchor="middle" font-size="20" font-weight="bold" fill="#fff">decisão do dono</text><rect x="396" y="190" width="330" height="14" rx="7" fill="#c3cbdd"/><rect x="396" y="224" width="290" height="14" rx="7" fill="#c3cbdd"/><rect x="396" y="258" width="350" height="14" rx="7" fill="#c3cbdd"/><rect x="396" y="318" width="160" height="52" rx="10" fill="#3fae5a"/><text x="476" y="352" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff">aprovar</text><rect x="584" y="318" width="160" height="52" rx="10" fill="#e05a5a"/><text x="664" y="352" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff">recusar</text><g class="bob"><circle cx="782" cy="108" r="17" fill="#e05a5a" stroke="#fff" stroke-width="3"/><text x="782" y="114" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">!</text></g><text x="480" y="452" text-anchor="middle" class="lbl">nada sensível acontece sem o dono autorizar</text><rect y="486" width="960" height="54" fill="#171c29"/><text x="28" y="512" class="cap">Evento: skill nova, gasto ou publicação esperam aprovação</text><text x="932" y="512" text-anchor="end" class="sm">ilustração genérica do modelo — sem dados reais</text>
+</svg>

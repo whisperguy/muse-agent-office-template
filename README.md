@@ -9,10 +9,18 @@ diário de atividades.
 > são fictícios e rotulados como exemplo. Nenhum dado real de nenhuma
 > pessoa, conta ou instalação faz parte dele.
 
+![Visão geral genérica do escritório de agentes em pixel art](assets/office-overview.svg)
+
+*Ilustração genérica do modelo (não é captura de uma instalação real):
+salas, mesas com telefones, TVs, estante e a equipe trabalhando. Mais
+imagens de eventos e animações na galeria
+[Veja o escritório em ação](#veja-o-escritório-em-ação-ilustrações-genéricas).*
+
 ## Sumário
 
 - [Para quem é (e o que este modelo não é)](#para-quem-é-e-o-que-este-modelo-não-é)
 - [O que tem no escritório](#o-que-tem-no-escritório)
+- [Veja o escritório em ação (ilustrações genéricas)](#veja-o-escritório-em-ação-ilustrações-genéricas)
 - [Como instalar (começa pelo seu MUSE)](#como-instalar-começa-pelo-seu-muse)
 - [Mapa do repositório](#mapa-do-repositório)
 - [Índice da documentação](#índice-da-documentação)
@@ -97,6 +105,25 @@ numa cena pixel art, em vez de uma lista de logs.
 - **Módulos opcionais desligados** por padrão
   ([`docs/optional-modules.md`](docs/optional-modules.md)).
 
+## Veja o escritório em ação (ilustrações genéricas)
+
+As imagens abaixo são **ilustrações originais em SVG** (algumas
+animadas), desenhadas só com personagens, números e textos fictícios —
+**não são capturas de tela de nenhuma instalação real**, seguindo a
+regra de privacidade deste modelo (ver
+[`assets/README.md`](assets/README.md)). Se uma animação não rodar na
+prévia, abra o arquivo `.svg` direto.
+
+| Evento | O que acontece |
+| --- | --- |
+| ![Telefone tocando e ordem repassada ao especialista](assets/event-order-phone.svg) | **Chegou uma ordem 📞** — o telefone do chefe toca, ele atende e repassa para o especialista certo pelo assunto. Cada agente executa **um pedido por vez**, em ordem de chegada; quem espera fica visível na fila. |
+| ![Fluxo de uma ordem do recebimento à conclusão](assets/flow-order-lifecycle.svg) | **Vida de uma ordem** — recebida → aguardando → planejando → trabalhando → conferindo → concluída. A barra de progresso anda **só por etapa real**, nunca por relógio, e uma vigia confere o diário a cada 5 minutos. |
+| ![Cartão de aprovação aguardando decisão do dono](assets/event-approval-queue.svg) | **Fila de aprovação ⚠️** — skill nova, gasto, publicação ou mensagem para outra pessoa param aqui e esperam o dono aprovar ou recusar. Nada sensível acontece sem autorização. |
+| ![Caixa de entregas com arquivos e selo de novidade](assets/event-delivery-box.svg) | **Caixa de entregas 📦** — arquivo gerado por uma ordem é depositado na caixa (com selo de novidade) antes de concluir, para abrir e baixar direto no escritório, sem caçar anexo em conversa. |
+| ![Duas TVs de monitoramento com números fictícios](assets/event-monitoring-tvs.svg) | **TVs de monitoramento 📺** — uso do plano e espaço livre sempre à vista, com atualização silenciosa e botão manual. No modelo, só números fictícios de exemplo. |
+| ![Animação da pausa para o café](assets/animation-coffee.svg) | **Pausa pro café ☕ (animação)** — de vez em quando alguém vai à cozinha: cafeteira trabalhando com vaporzinho e onomatopeia ("glub... glub..."), sem travar o trabalho de ninguém. |
+| ![Escritório à noite com luar nas janelas](assets/animation-night-moonlight.svg) | **Noite no escritório 🌙 (animação)** — feixes de luar azul-prateado entram pelas janelas e a luz quente interna clareia as mesas sem apagar a lua. |
+
 ## Como instalar (começa pelo seu MUSE)
 
 A instalação **não** é um script que roda sozinho: ela começa quando
@@ -162,7 +189,7 @@ balcão de ordens ([`docs/chat-order-desk.md`](docs/chat-order-desk.md)).
 | `template/` | Especificação aplicável na instalação e papéis genéricos dos agentes. |
 | `config/` | Exemplos fictícios de configuração (módulos, monitoramento, escritório). |
 | `data/` | Dados fictícios de exemplo (agentes, ordens, diário, decisões, skills, monitoramento). |
-| `assets/` | Artes pixel genéricas de exemplo. |
+| `assets/` | Ilustrações SVG genéricas (eventos, animações e fluxo) usadas na galeria acima — catálogo em [`assets/README.md`](assets/README.md). |
 | `scripts/` | Sorteio de nomes dos agentes de monitoramento e checagem de privacidade. |
 | `.env.example` | Só **nomes** de variáveis, sempre vazias. Nunca valores reais. |
 | `.gitignore` | Travas contra segredo, histórico, memória e foto pessoal entrarem no repo. |
