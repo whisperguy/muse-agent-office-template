@@ -14,8 +14,9 @@ Aplique esta especificação no assistente de quem instalar:
   repositório do modelo.
 - O escritório nasce com uma conversa ligada ao balcão de ordens:
   pedido no chat (com ou sem anexo) cai na fila de produção seguindo
-  as regras do escritório e o resultado/arquivo volta na conversa
-  (ver `docs/chat-order-desk.md`).
+  as regras do escritório, o resultado volta na conversa e arquivo
+  gerado vai para a caixa de entregas 📦 (ver `docs/chat-order-desk.md`
+  e `docs/delivery-box.md`).
 - Telefone para ordem nascida fora do balcão da tela: ordem vinda do
   chat toca o telefone do assistente-chefe igual à do balcão (luz e
   ondinhas até ele voltar/sentar e atender, balão de atendimento, depois
@@ -23,9 +24,12 @@ Aplique esta especificação no assistente de quem instalar:
   volta ao concluir/cancelar e anti-duplicação (cada ordem/evento toca
   uma vez; atualizar/recarregar não repete; aguardando só toca ao ser
   promovida), sem piscar nem remontar a cena.
-- Entrega refinada: quando o pedido gera arquivo, o arquivo é anexado de
-  verdade na conversa do escritório; texto de resposta da ordem, sozinho,
-  não conta como entrega do arquivo.
+- Caixa de entregas 📦: quando o pedido gera arquivo, a equipe deposita
+  o arquivo na caixa dentro do escritório antes de concluir (botão com
+  selo de novas, hoje + histórico, prévia/player, abrir/baixar/excluir)
+  e a resposta aponta para a caixa; texto de resposta sozinho não conta
+  como entrega, e depósito falhado é avisado como indisponível, nunca
+  fingido (ver `docs/delivery-box.md`).
 - Fila de aprovação obrigatória para skill nova, publicação, gasto,
   exclusão e contato com outras pessoas; sensível sempre pelo cartão
   oficial.
@@ -38,7 +42,11 @@ Aplique esta especificação no assistente de quem instalar:
   com obra realmente começada (ver `docs/order-desk.md` e
   `docs/maintenance-mode.md`).
 - Layout: cozinha sem móveis empilhados, vasos encostados nas paredes,
-  luar azul-prateado fraco nas janelas à noite com luz interna quente,
+  luar azul-prateado **visível de verdade** nas janelas à noite (alpha
+  comparável ao sol, acima do véu noturno e da luz quente) e plano de
+  iluminação noturna quente **sem luminárias de chão** (banho de teto,
+  brilho nas mesas de quem trabalha, pendente na mesinha da cozinha,
+  sem apagar os feixes da lua),
   dados novos sem remontar a cena (sem tremida — inclusive troca de
   etapa da ordem e botão das TVs), animação do café com cafeteira
   (espera em frente à máquina, balão de onomatopeia, fumacinha, xícara

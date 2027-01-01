@@ -1,5 +1,34 @@
 # Changelog do modelo
 
+## Caixa de entregas, luar visível e novo plano de iluminação (genérico)
+
+- **Caixa de entregas 📦** (`docs/delivery-box.md`): botão junto a
+  tarefas/diário com selo de entregas novas; janela com hoje +
+  histórico, miniatura/player/ícone, agente e ordem de origem,
+  abrir/baixar direto e excluir com confirmação. A equipe deposita
+  cada arquivo gerado na caixa **antes de concluir a ordem** (título
+  curto, nome original, agente, ordem, arquivo; ~10 MB por arquivo) e
+  a resposta aponta para a caixa — nunca "está na conversa" nem
+  galeria. Depósito que falhar vira referência indisponível avisada na
+  resposta, nunca entrega fingida. Motivo: a tarefa da equipe nem
+  sempre consegue postar/anexar na conversa; a caixa entrega dentro do
+  próprio escritório, sem vigia/gatilho, e pode ser retirada se o dono
+  não gostar. Isto **substitui** a regra anterior de anexar o arquivo
+  gerado na conversa do escritório.
+- **Luar visível de verdade**: feixes da lua com presença comparável à
+  dos raios de sol (ex.: alpha ~0,42, cor prata-azulada mais clara,
+  feixes mais longos) e pintados **acima** do véu azul da noite e da
+  luz quente interna — alpha fraco (ex.: 0,15) enterrado sob o véu
+  some na tela. Perto das janelas, o luar manda.
+- **Novo plano de iluminação noturna, sem luminárias de chão**
+  (testadas e rejeitadas em uso): à noite, banho quente de teto,
+  brilho quentinho nas mesas de quem está trabalhando e pendente sobre
+  a mesinha da cozinha — tudo sem apagar os raios da lua nas janelas.
+  De dia, presença discreta.
+
+Todos os itens são genéricos: nenhum nome, número, rotina, conversa,
+anexo ou dado real de nenhuma instalação faz parte desta atualização.
+
 ## Telefone para ordens fora do balcão e entrega com arquivo (genérico)
 
 - **Telefone do chefe toca para ordem nascida fora do balcão da tela**:

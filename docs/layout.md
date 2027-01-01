@@ -20,7 +20,12 @@ Visão de cima (top-down), salas genéricas ligadas por corredores:
   toque; aguardando na fila só toca ao ser promovida), sem remontar a
   cena (detalhes em `order-desk.md` e `chat-order-desk.md`).
 - **Iluminação por horário** — o escritório clareia/escurece conforme a
-  hora local configurada na instalação.
+  hora local configurada na instalação (luar visível + plano noturno
+  quente sem luminárias de chão, nas regras abaixo).
+- **Caixa de entregas 📦** — botão junto a tarefas/diário com selo de
+  entregas novas; arquivo gerado por ordem é depositado nela pela
+  equipe antes de concluir, com prévia/player e abrir/baixar direto
+  (ver `delivery-box.md`).
 - **Cafezinho** — cozinha/cantinho com cafeteira na bancada; agentes
   ociosos podem conversar entre si com falas genéricas (animação do
   café abaixo).
@@ -40,10 +45,18 @@ vem da configuração da própria instalação.
   rente a uma parede de verdade (externa, divisória ou meia-parede),
   nenhum perdido no meio ou em corredor, sem bloquear passagens,
   mesas nem móveis. Se esbarrar, deslizar ao longo da mesma parede.
-- **Luar nas janelas** — à noite os feixes que entram pelas janelas são
-  azul-prateados e fracos (ex.: `#a8c4f0`, bem mais fraco que o sol do
-  dia), com halo azulado na lua, contrastando com a luz interna quente.
-  Transições de anoitecer/amanhecer suaves, sem salto de cor.
+- **Luar nas janelas, visível de verdade** — à noite os feixes da lua
+  têm presença comparável à dos raios de sol do dia (ex.: alpha ~0,42,
+  cor prata-azulada clara, feixes longos), com halo azulado na lua, e
+  são pintados **acima** do véu azul da noite e da luz quente interna.
+  Alpha fraco (ex.: 0,15) enterrado sob o véu some na tela — conferir à
+  noite de verdade, não só no código. Perto das janelas o luar manda;
+  transições de anoitecer/amanhecer suaves, sem salto de cor.
+- **Plano de iluminação noturna, sem luminárias de chão** (testadas e
+  rejeitadas em uso) — à noite o escritório clareia com banho quente de
+  teto, brilho quentinho nas mesas de quem está trabalhando e pendente
+  sobre a mesinha da cozinha, sem apagar os raios da lua nas janelas.
+  De dia, presença discreta do mesmo plano.
 - **Interface** — botões laterais abrem tarefas concluídas e diário em
   janelas flutuantes; avisos de conclusão ficam poucos minutos em
   destaque (com limite de acúmulo) e depois vão para o histórico;

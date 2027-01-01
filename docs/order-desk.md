@@ -3,7 +3,8 @@
 - O dono escreve uma ordem no balcão **ou na conversa ligada ao balcão**
   (ver `chat-order-desk.md`): pedido no chat, com ou sem anexo, cai na
   mesma fila de produção, sem duplicar ordem que já entrou pelo balcão,
-  e o resultado/arquivo é entregue na conversa.
+  o resultado volta na conversa e arquivo gerado vai para a caixa de
+  entregas 📦.
 - No balcão, o campo é longo (ex.: até 8.000
   caracteres, com contador visível, quebras de linha preservadas e
   aviso ao passar do limite — nunca truncar em silêncio).
@@ -30,9 +31,12 @@
   toque, e a mesma ordem não entra duas vezes por portas diferentes.
   Ordem aguardando na fila não toca até ser promovida; promovida, toca
   como ordem nova. Nada disso pisca nem remonta a cena.
-- **Entrega com arquivo**: quando a ordem gera arquivo, ele é anexado de
-  verdade na conversa do escritório; texto de resposta na ordem/painel,
-  sozinho, não conta como entrega do arquivo (ver `chat-order-desk.md`).
+- **Entrega com arquivo**: quando a ordem gera arquivo, a equipe o
+  deposita na **caixa de entregas 📦** do escritório antes de concluir
+  (título curto, nome original, agente, ordem de origem, arquivo até
+  ~10 MB) e a resposta aponta para a caixa; texto de resposta sozinho
+  não conta como entrega, e depósito falhado vira referência
+  indisponível avisada, nunca entrega fingida (ver `delivery-box.md`).
 - Cada etapa entra no **diário** do escritório.
 
 ## Fila por agente

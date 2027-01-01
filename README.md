@@ -30,17 +30,25 @@ diário de atividades.
   (`docs/order-desk.md`).
 - **Chat ligado ao balcão**: o escritório nasce com uma conversa
   dedicada; pedido no chat (com ou sem anexo) cai na fila de produção
-  seguindo as regras do escritório e o resultado/arquivo é entregue na
-  conversa (`docs/chat-order-desk.md`). Ordem vinda do chat toca o
+  seguindo as regras do escritório e o resultado volta na conversa
+  (`docs/chat-order-desk.md`). Ordem vinda do chat toca o
   telefone do chefe igual à do balcão (ele atende sentado e liga para o
   especialista; ligação de volta ao concluir/cancelar; cada ordem toca
-  uma única vez), e arquivo gerado é **anexado de verdade** na conversa —
-  resposta só em texto não conta como entrega do arquivo.
+  uma única vez).
+- **Caixa de entregas 📦**: arquivo gerado por uma ordem é depositado
+  pela equipe, antes de concluir, numa caixa dentro do próprio
+  escritório (botão com selo de entregas novas, hoje + histórico,
+  prévia/player, abrir/baixar/excluir) — o dono não caça arquivo na
+  galeria nem depende de anexo no chat, e resposta só em texto não
+  conta como entrega do arquivo (`docs/delivery-box.md`).
 - **Fila por agente** (um pedido por vez, em ordem de chegada), barra de
   progresso por etapa real sem piscada nas trocas de etapa, vigia que
   verifica e age a cada 5 minutos com luz vermelha no telefone do chefe,
   animação do café com cafeteira e modo manutenção fail-open
   (`docs/order-desk.md`, `docs/layout.md`, `docs/maintenance-mode.md`).
+- **Iluminação noturna** com luar azul-prateado visível de verdade nas
+  janelas e luz quente interna que não apaga os feixes da lua — sem
+  luminárias de chão (`docs/layout.md`).
 - **Módulos opcionais desligados** por padrão (`docs/optional-modules.md`).
 
 ## Instalação guiada (resumo)

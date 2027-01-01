@@ -51,15 +51,17 @@
     "createdWithOffice": true,
     "ordersFromChatEnterProductionQueue": true,
     "attachmentsFollowOrder": true,
-    "resultAndFilesDeliveredInChat": true,
-    "generatedFileMustBeAttachedInChat": true,
+    "resultAndFilesDeliveredInChat": false,
+    "generatedFileMustBeAttachedInChat": false,
     "orderTextAloneIsNotFileDelivery": true,
     "noDuplicateWithOrderDesk": true,
     "bossPhoneRingsForChatOrders": true,
     "bossAnswersSeatedThenCallsSpecialist": true,
     "returnCallOnCompleteOrCancel": true,
     "ringOncePerOrderEventNoDuplicateOnRefresh": true,
-    "queuedOrderRingsOnlyWhenPromoted": true
+    "queuedOrderRingsOnlyWhenPromoted": true,
+    "resultDeliveredInChat": true,
+    "generatedFileGoesToDeliveryBox": true
   },
   "interface": {
     "noFlickerOnStageChange": true,
@@ -71,5 +73,26 @@
     "onomatopoeiaBalloon": true,
     "steamWhileBrewing": true,
     "oneAtATimeAtCoffeeMaker": true
+  },
+  "deliveryBox": {
+    "buttonBesideTasksAndDiary": true,
+    "unseenBadge": true,
+    "todayPlusHistory": true,
+    "previewOrPlayer": true,
+    "openDownloadDeleteWithConfirmation": true,
+    "teamDepositsBeforeCompletingOrder": true,
+    "maxFileSizeMbExample": 10,
+    "failedDepositReportedAsUnavailableNeverFaked": true,
+    "removableModule": true
+  },
+  "nightLighting": {
+    "moonBeamsClearlyVisible": true,
+    "moonBeamAlphaExample": 0.42,
+    "moonBeamsPaintedAboveNightVeilAndWarmLight": true,
+    "noFloorLamps": true,
+    "warmCeilingWash": true,
+    "warmGlowOnWorkingDesks": true,
+    "pendantOverKitchenTable": true,
+    "warmLightMustNotEraseMoonBeams": true
   }
 }
