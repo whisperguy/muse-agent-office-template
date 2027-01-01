@@ -6,7 +6,9 @@ estante e personagens fictícios.
 Regras:
 
 - Sem fotos pessoais.
-- Sem capturas de tela de instalações reais.
+- Captura de tela de instalação real só entra **anonimizada pelo
+  dono**: nomes dos agentes removidos das plaquinhas, números reais
+  e data/hora cobertos (ver `screenshots/`).
 - Sem logotipos ou marcas de empresas reais.
 - Nomes, números e textos nas imagens são fictícios e rotulados como
   exemplo quando aparecem.
@@ -33,3 +35,18 @@ texto ou de vetor). Algumas têm animação interna (CSS) e respeitam
 Ao adicionar uma ilustração nova: mantenha tudo fictício, descreva a
 imagem no `aria-label`/`<title>` do SVG, registre aqui no catálogo e
 rode `node scripts/privacy-check.js` antes de enviar.
+
+## Prints reais anonimizados (`screenshots/`)
+
+Capturas de tela reais do escritório do dono em funcionamento,
+liberadas por ele como referência visual, com os nomes dos agentes
+removidos das plaquinhas e números reais e data/hora cobertos. O PNG
+vai embutido em base64 dentro de um SVG (texto UTF-8), porque o
+envio ao repositório é só de arquivos de texto.
+
+| Arquivo | O que mostra |
+| --- | --- |
+| `screenshots/screenshot-office-overview.svg` | Visão geral: salas, TVs (números cobertos), mesas, cozinha e balão de confirmação de envio. |
+| `screenshots/screenshot-desks-and-kitchen.svg` | Espaço das mesas e cozinha, com balão de conversa. |
+| `screenshots/screenshot-kitchen-small-talk.svg` | Bate-papo leve na cozinha, com balões de conversa. |
+| `screenshots/screenshot-version-badge.svg` | Balão confirmando o selo de versão estável. |

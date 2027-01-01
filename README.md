@@ -124,6 +124,21 @@ prévia, abra o arquivo `.svg` direto.
 | ![Animação da pausa para o café](assets/animation-coffee.svg) | **Pausa pro café ☕ (animação)** — de vez em quando alguém vai à cozinha: cafeteira trabalhando com vaporzinho e onomatopeia ("glub... glub..."), sem travar o trabalho de ninguém. |
 | ![Escritório à noite com luar nas janelas](assets/animation-night-moonlight.svg) | **Noite no escritório 🌙 (animação)** — feixes de luar azul-prateado entram pelas janelas e a luz quente interna clareia as mesas sem apagar a lua. |
 
+### Prints reais do escritório funcionando (anonimizados)
+
+Além das ilustrações, o dono do modelo liberou capturas de tela reais
+do escritório em funcionamento como referência visual — **com os
+nomes dos agentes removidos das plaquinhas** e números reais e
+data/hora cobertos antes de publicar. É assim que uma instalação de
+verdade se parece:
+
+| Print | O que mostra |
+| --- | --- |
+| ![Print anonimizado: visão geral do escritório funcionando](assets/screenshots/screenshot-office-overview.svg) | **Visão geral** — salas dos especialistas, TVs de monitoramento (números cobertos), espaço das mesas, cozinha e balão de confirmação de envio. Plaquinhas em branco: nomes removidos. |
+| ![Print anonimizado: mesas e cozinha](assets/screenshots/screenshot-desks-and-kitchen.svg) | **Mesas e cozinha** — agentes nas mesas do espaço aberto e o movimento na cozinha, com balão de conversa. |
+| ![Print anonimizado: conversa na cozinha](assets/screenshots/screenshot-kitchen-small-talk.svg) | **Bate-papo na cozinha ☕** — balões de conversa leve entre agentes durante a pausa. |
+| ![Print anonimizado: selo de versão conferido](assets/screenshots/screenshot-version-badge.svg) | **Selo de versão** — balão confirmando a versão estável marcada no escritório. |
+
 ## Como instalar (começa pelo seu MUSE)
 
 A instalação **não** é um script que roda sozinho: ela começa quando
@@ -223,8 +238,10 @@ A lista completa, agrupada por assunto, está em
   de cada pessoa nasce **privada**; tornar qualquer cópia pública exige
   aprovação separada do dono, depois de revisar
   [`docs/privacy-checklist.md`](docs/privacy-checklist.md).
-- Nenhum token, dado pessoal, conversa, memória, foto ou captura real
-  entra aqui. `.gitignore` e `scripts/privacy-check.js` são as travas —
+- Nenhum token, dado pessoal, conversa, memória ou foto entra aqui.
+  Captura de tela só entra anonimizada pelo dono (nomes removidos,
+  números reais e data/hora cobertos), como os prints de referência
+  da galeria acima. `.gitignore` e `scripts/privacy-check.js` são as travas —
   rode `node scripts/privacy-check.js` antes de enviar qualquer mudança.
 - `.env.example` contém só nomes de variáveis vazias.
 - Ações sensíveis (gastar, apagar, publicar, falar com outras pessoas,

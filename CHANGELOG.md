@@ -1,5 +1,19 @@
 # Changelog do modelo
 
+## Prints reais anonimizados do escritório funcionando
+
+- **4 capturas de tela reais em `assets/screenshots/`**, liberadas
+  pelo dono como referência visual do escritório em funcionamento:
+  visão geral, mesas e cozinha, bate-papo na cozinha e selo de
+  versão conferido.
+- **Anonimização antes de publicar**: nomes dos agentes removidos de
+  todas as plaquinhas; no print geral, números reais das TVs de
+  monitoramento e data/hora do topo também cobertos.
+- PNG embutido em base64 dentro de SVG (texto UTF-8), com título e
+  descrição acessíveis; galeria do README ganhou a seção "Prints
+  reais do escritório funcionando (anonimizados)" e o catálogo de
+  `assets/README.md` registra cada print e a regra de anonimização.
+
 ## Galeria de ilustrações: eventos, animações e fluxo (genérico)
 
 - **8 ilustrações SVG originais novas em `assets/`**: visão geral do
