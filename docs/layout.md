@@ -61,7 +61,13 @@ vem da configuração da própria instalação.
   janelas flutuantes; avisos de conclusão ficam poucos minutos em
   destaque (com limite de acúmulo) e depois vão para o histórico;
   concluídas e canceladas somem da exibição à meia-noite local (o
-  registro é mantido); relógio centralizado na barra superior.
+  registro é mantido).
+- **Barra do topo do frame** — selo de versão alinhado ao **canto
+  superior esquerdo** do frame do escritório e relógio alinhado ao
+  **canto superior direito**. Sem frase de status do tipo "TVs
+  atualizadas" na barra: o botão **Atualizar TVs** continua lá e,
+  enquanto a atualização roda, mostra **animação de carregamento**
+  no próprio botão (volta ao normal ao terminar, sem piscar a cena).
 - **Sem tremida** — dados novos entram sem remontar a cena nem perder
   posições; a iluminação recalcula no máximo 1x/minuto; atualizar a
   barra de progresso, trocar de etapa ou apertar o botão de atualizar

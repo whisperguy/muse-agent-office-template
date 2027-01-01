@@ -60,8 +60,11 @@ numa cena pixel art, em vez de uma lista de logs.
   ([`docs/agents.md`](docs/agents.md)).
 - **TVs de monitoramento**: uma de uso do plano (% + data de renovação) e
   outra de espaço livre. Atualizam de hora em hora em silêncio + botão
-  manual sem piscar a cena. No modelo, só números fictícios
-  ([`docs/monitoring-tvs.md`](docs/monitoring-tvs.md)).
+  **Atualizar TVs** com animação de carregamento, sem frase de status
+  na barra e sem piscar a cena. Barra do topo: versão no canto superior
+  esquerdo do frame, relógio no canto superior direito. No modelo, só
+  números fictícios ([`docs/monitoring-tvs.md`](docs/monitoring-tvs.md),
+  [`docs/layout.md`](docs/layout.md)).
 - **Fila de aprovação** obrigatória antes de usar skill nova, publicar
   qualquer coisa, gastar, apagar ou falar com outras pessoas
   ([`docs/approval-queue.md`](docs/approval-queue.md)).

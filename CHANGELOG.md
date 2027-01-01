@@ -1,5 +1,18 @@
 # Changelog do modelo
 
+## Barra do topo: versão, relógio e botão das TVs (genérico)
+
+- **Versão no canto superior esquerdo** do frame do escritório e
+  **relógio no canto superior direito** (antes o relógio era descrito
+  como centralizado na barra superior).
+- **Frase "TVs atualizadas" removida** da barra do topo: sem texto de
+  status de atualização.
+- **Botão Atualizar TVs com animação de carregamento** enquanto a
+  atualização roda, voltando ao normal ao terminar, sem piscar a cena.
+- Registrado em `docs/layout.md`, `docs/monitoring-tvs.md`,
+  `template/office-spec.md`, README e `config/office.example.json`
+  (flags da interface). Só especificação genérica, nenhum dado real.
+
 ## Prints reais anonimizados do escritório funcionando
 
 - **4 capturas de tela reais em `assets/screenshots/`**, liberadas

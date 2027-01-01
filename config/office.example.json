@@ -66,7 +66,11 @@
   "interface": {
     "noFlickerOnStageChange": true,
     "noFlickerOnTvRefreshButton": true,
-    "dataUpdatesWithoutRemountingScene": true
+    "dataUpdatesWithoutRemountingScene": true,
+    "versionBadgeTopLeftOfFrame": true,
+    "clockTopRightOfFrame": true,
+    "noTvsUpdatedStatusPhraseInTopBar": true,
+    "tvRefreshButtonLoadingAnimation": true
   },
   "coffeeAnimation": {
     "waitAtCoffeeMakerFirst": true,

@@ -9,9 +9,12 @@ Aplique esta especificação no assistente de quem instalar:
   gato opcional.
 - Equipe com papéis genéricos configuráveis (ver `agent-roles.md`).
 - TVs atualizam de hora em hora (intervalo configurável) em silêncio,
-  sem avisos externos, + botão manual que não faz a cena piscar;
-  mostram apenas dados da própria instalação, conectados fora do
-  repositório do modelo.
+  sem avisos externos, + botão **Atualizar TVs** com **animação de
+  carregamento** enquanto atualiza, sem frase de status "TVs
+  atualizadas" e sem fazer a cena piscar; mostram apenas dados da
+  própria instalação, conectados fora do repositório do modelo.
+- Barra do topo do frame: selo de versão alinhado ao canto superior
+  esquerdo e relógio alinhado ao canto superior direito.
 - O escritório nasce com uma conversa ligada ao balcão de ordens:
   pedido no chat (com ou sem anexo) cai na fila de produção seguindo
   as regras do escritório, o resultado volta na conversa e arquivo
