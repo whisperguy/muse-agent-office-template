@@ -70,3 +70,39 @@ Aplique esta especificação no assistente de quem instalar:
   X/Esc/clique fora fecha), sem inventar rota para galeria externa;
   Baixar busca o arquivo, força download com nome certo e avisa na
   tela se falhar — nunca botão mudo (ver `docs/delivery-box.md`).
+
+## Fluxo de instalação (obrigatório ao aplicar o modelo)
+
+Detalhe em `docs/installation.md`. Quem manda é o usuário do MUSE que
+instala; o repositório é só referência — conflito entre modelo e
+pedido do usuário se resolve a favor do usuário, com aviso.
+
+0. **Descoberta pelo repositório**: a instalação começa quando o
+   usuário pede ao seu próprio MUSE para procurar/ver o repositório
+   do modelo (texto pronto no README) e começar a partir dele. Nada é
+   criado nessa etapa.
+1. **Inventário antes de propor**: nome do assistente, conversas,
+   rotinas, monitoramentos e skills que já existem na conta — só
+   leitura, sem duplicar nem sobrescrever; o que já existe é candidato
+   a reaproveitar.
+2. **Plano aprovado antes de construir**: o que cria, o que
+   reaproveita, o que fica desligado e o consumo estimado (rotulado
+   como estimativa). Sem aprovação, não constrói.
+3. **Perguntas mínimas com padrão inteligente**: só o que não dá para
+   descobrir no inventário (`setup-questions.md`); nomes dos monitores
+   continuam sorteados na instalação.
+4. **Etapas com estado gravado e retomada sem duplicar**: núcleo →
+   conversa + telefones + fila → caixa de entregas + atenção +
+   plaquinha → TVs nas fontes reais da própria pessoa (sem fonte =
+   "sem fonte", nunca número inventado) → rotinas e vigia **só se
+   aprovados**. Interrompeu, retoma do estado gravado conferindo o
+   que já existe.
+5. **Teste de aceitação por etapa**, incluindo arquivo gerado
+   depositado na caixa de entregas e aberto/baixado no PC e no
+   celular. Etapa que falhou não é entregue como pronta.
+6. **Entrega com manifesto**: versão do modelo instalada registrada,
+   rotinas ativas, consumo estimado e como desligar cada módulo sem
+   apagar escritório nem dados.
+7. **Atualizações futuras por lista de diferenças**, só com aprovação,
+   preservando nomes, equipe, conversas, rotinas e dados existentes;
+   manifesto atualizado ao final.

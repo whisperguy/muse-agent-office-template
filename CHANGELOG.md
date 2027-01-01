@@ -1,5 +1,38 @@
 # Changelog do modelo
 
+## Novo fluxo de instalação: descoberta pelo repositório, inventário e plano aprovado (genérico)
+
+- **Ponto de partida**: a instalação começa quando o usuário pede ao
+  **seu próprio MUSE** para procurar/ver o repositório do modelo e
+  começar o processo a partir dele. O README traz **texto pronto para
+  copiar e colar** pedindo para o MUSE ler o modelo e apresentar o
+  plano de instalação antes de criar qualquer coisa. O repositório é
+  referência; **quem manda é o usuário** daquele MUSE — conflito entre
+  modelo e pedido do usuário se resolve a favor do usuário, com aviso.
+- **Fluxo em 8 passos** (`docs/installation.md`): 0) descoberta pelo
+  repositório, sem criar nada; 1) **inventário** do que já existe na
+  conta (nome do assistente, conversas, rotinas, monitoramentos,
+  skills), sem duplicar nem sobrescrever; 2) **plano de instalação
+  aprovado antes de construir** — o que cria, reaproveita, fica
+  desligado e consumo estimado; 3) **perguntas mínimas com padrão
+  inteligente**, só o que não dá para descobrir, mantendo o **sorteio**
+  dos nomes dos monitores; 4) **instalação em etapas com estado
+  gravado e retomada sem duplicar** — núcleo, conversa + telefones +
+  fila, caixa de entregas + atenção + plaquinha, TVs nas fontes reais,
+  rotinas e vigia só aprovados; 5) **teste de aceitação por etapa**,
+  incluindo arquivo na caixa de entregas aberto/baixado no PC e no
+  celular; 6) **entrega** com versão registrada em manifesto, rotinas
+  ativas, consumo estimado e como desligar módulos; 7) **atualizações
+  futuras por lista de diferenças**, só com aprovação, preservando
+  nomes, equipe e dados.
+- Arquivos atualizados: `README.md`, `docs/installation.md`,
+  `template/setup-questions.md` (perguntas com padrão inteligente e
+  reaproveitamento do inventário) e `template/office-spec.md` (fluxo
+  como parte obrigatória da especificação).
+
+Todos os itens são genéricos: nenhum nome, número, rotina, conversa,
+anexo ou dado real de nenhuma instalação faz parte desta atualização.
+
 ## Fila de atenção, ação atual na mesa e caixa que abre/baixa de verdade (genérico)
 
 - **Fila de atenção ⚠️** (`docs/attention-queue.md`): botão no mesmo

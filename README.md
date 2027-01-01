@@ -56,14 +56,58 @@ diário de atividades.
   real registrado no diário, nunca inventada (`docs/attention-queue.md`).
 - **Módulos opcionais desligados** por padrão (`docs/optional-modules.md`).
 
-## Instalação guiada (resumo)
+## Como instalar (começa pelo seu MUSE)
 
-Na primeira aplicação do modelo, o assistente pergunta: nome do
-assistente, funções da equipe, horários das rotinas, quais módulos ligar
-e conecta as fontes de monitoramento **da própria pessoa** — fora deste
-repositório. O escritório já nasce com a conversa ligada ao balcão de
-ordens (`docs/chat-order-desk.md`). Passo a passo em
-`docs/installation.md` e perguntas em `template/setup-questions.md`.
+A instalação **não** é um script que roda sozinho: ela começa quando
+você pede ao **seu próprio MUSE** para procurar/ver este repositório e
+começar o processo a partir dele. O repositório é só a referência —
+**quem manda é você**, dono daquele MUSE. Se algo do modelo conflitar
+com o que você pedir, vale o seu pedido (e o assistente deve avisar do
+conflito, não obedecer ao repositório em silêncio).
+
+### Texto pronto para copiar e colar no seu MUSE
+
+```text
+MUSE, quero instalar um escritório virtual de agentes a partir de um
+modelo. O modelo está neste repositório: [cole aqui o link do
+repositório muse-agent-office-template]
+
+Procure/abra esse repositório, leia o README e docs/installation.md e
+comece o processo de instalação a partir dele. Antes de criar qualquer
+coisa: (1) faça o inventário do que já existe na minha conta — nome do
+assistente, conversas, rotinas, monitoramentos e skills — sem duplicar
+nem sobrescrever nada; (2) me apresente o plano de instalação para eu
+aprovar, dizendo o que será criado, o que será reaproveitado, o que
+fica desligado e o consumo estimado. Só construa depois que eu aprovar
+o plano. O repositório é referência; quem manda sou eu.
+```
+
+### O fluxo, em resumo (detalhe em `docs/installation.md`)
+
+0. **Descoberta pelo repositório** — você mostra o modelo ao seu MUSE
+   com o texto acima; nada é criado nessa etapa.
+1. **Inventário** do que já existe na conta (nome do assistente,
+   conversas, rotinas, monitoramentos, skills), sem duplicar nem
+   sobrescrever.
+2. **Plano de instalação aprovado antes de construir** — o que cria,
+   o que reaproveita, o que fica desligado e o consumo estimado.
+3. **Perguntas mínimas com padrão inteligente** — só o que não dá para
+   descobrir sozinho (`template/setup-questions.md`); os nomes dos
+   monitores continuam **sorteados** na instalação.
+4. **Instalação em etapas, com estado gravado e retomada sem
+   duplicar**: núcleo → conversa + telefones + fila → caixa de
+   entregas + atenção + plaquinha → TVs nas fontes reais → rotinas e
+   vigia **só se aprovados**.
+5. **Teste de aceitação por etapa**, incluindo gerar um arquivo,
+   depositar na caixa de entregas e abrir/baixar no PC e no celular.
+6. **Entrega** com versão registrada em manifesto, rotinas ativas,
+   consumo estimado e como desligar cada módulo.
+7. **Atualizações futuras por lista de diferenças**, só com aprovação,
+   preservando nomes, equipe e dados já existentes.
+
+As fontes de monitoramento são as **da própria pessoa**, conectadas
+fora deste repositório, e o escritório nasce com a conversa ligada ao
+balcão de ordens (`docs/chat-order-desk.md`).
 
 ## Privacidade (resumo)
 
