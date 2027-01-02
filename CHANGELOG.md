@@ -1,5 +1,19 @@
 # Changelog do modelo
 
+## Galeria refeita em pixel art 16-bit (genérico)
+
+- As 8 ilustrações da galeria (visão geral, telefone da ordem, vida
+  da ordem, fila de aprovação, caixa de entregas, TVs de
+  monitoramento, pausa pro café e noite com luar) e o desenho de
+  exemplo foram **redesenhados em pixel art 16-bit estilo RPG**, no
+  mesmo estilo de arte do escritório: personagens pocket originais,
+  grade de 192×120 pixels, SVG editável com bordas nítidas
+  (`crispEdges`) e animações CSS respeitando `prefers-reduced-motion`.
+- Mesmos nomes de arquivo: a galeria do README e o catálogo em
+  `assets/README.md` continuam valendo, só com a descrição do estilo
+  atualizada. Arte 100% original (sem sprites de jogos existentes),
+  só personagens, números e textos fictícios, nenhum dado pessoal.
+
 ## v1.1-beta — Elevador com ascensorista e mecânica de novo andar (genérico)
 
 - **Elevador na parede lateral, silhueta mínima**: vista de cima, só o

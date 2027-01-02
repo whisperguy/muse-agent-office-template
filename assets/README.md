@@ -15,9 +15,12 @@ Regras:
 
 ## Catálogo de ilustrações
 
-Todas são SVG originais (texto UTF-8, editáveis em qualquer editor de
-texto ou de vetor). Algumas têm animação interna (CSS) e respeitam
-`prefers-reduced-motion`. São usadas na galeria do
+Todas são SVG originais em **pixel art 16-bit** (estilo RPG,
+personagens pocket originais, no mesmo estilo visual do escritório;
+grade de 192×120 pixels desenhada pixel a pixel e renderizada com
+`shape-rendering="crispEdges"`). São texto UTF-8, editáveis em
+qualquer editor de texto ou de vetor. Algumas têm animação interna
+(CSS) e respeitam `prefers-reduced-motion`. São usadas na galeria do
 [`README.md`](../README.md#veja-o-escritório-em-ação-ilustrações-genéricas).
 
 | Arquivo | O que mostra |
@@ -32,7 +35,9 @@ texto ou de vetor). Algumas têm animação interna (CSS) e respeitam
 | `animation-night-moonlight.svg` | Animação: escritório à noite, luar azul-prateado nas janelas e luz quente interna. |
 | `placeholder-office.svg` | Desenho genérico antigo de exemplo, mantido como referência simples de layout. |
 
-Ao adicionar uma ilustração nova: mantenha tudo fictício, descreva a
+Ao adicionar uma ilustração nova: mantenha o estilo pixel art
+16-bit do escritório (personagens pocket originais, sem copiar
+personagens, cenários ou sprites de jogos existentes), tudo fictício, descreva a
 imagem no `aria-label`/`<title>` do SVG, registre aqui no catálogo e
 rode `node scripts/privacy-check.js` antes de enviar.
 

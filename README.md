@@ -11,8 +11,10 @@ diário de atividades.
 
 ![Visão geral genérica do escritório de agentes em pixel art](assets/office-overview.svg)
 
-*Ilustração genérica do modelo (não é captura de uma instalação real):
-salas, mesas com telefones, TVs, estante e a equipe trabalhando. Mais
+*Ilustração genérica do modelo em pixel art 16-bit, no mesmo estilo
+visual do escritório — personagens pocket originais, arte desenhada
+pixel a pixel (não é captura de uma instalação real): salas, mesas
+com telefones, TVs, estante e a equipe trabalhando. Mais
 imagens de eventos e animações na galeria
 [Veja o escritório em ação](#veja-o-escritório-em-ação-ilustrações-genéricas).*
 
@@ -134,8 +136,10 @@ diferenças aprovada. As versões ficam marcadas nas
 
 ## Veja o escritório em ação (ilustrações genéricas)
 
-As imagens abaixo são **ilustrações originais em SVG** (algumas
-animadas), desenhadas só com personagens, números e textos fictícios —
+As imagens abaixo são **ilustrações originais em pixel art 16-bit**
+(estilo RPG, personagens pocket, algumas animadas), no mesmo estilo
+de arte do escritório, em SVG editável e desenhadas só com
+personagens, números e textos fictícios —
 **não são capturas de tela de nenhuma instalação real**, seguindo a
 regra de privacidade deste modelo (ver
 [`assets/README.md`](assets/README.md)). Se uma animação não rodar na
