@@ -1,5 +1,44 @@
 # Changelog do modelo
 
+## v1.1-beta — Elevador com ascensorista e mecânica de novo andar (genérico)
+
+- **Elevador na parede lateral, silhueta mínima**: vista de cima, só o
+  vão escuro embutido, a fresta dourada de luz na borda da porta, a
+  luzinha do painel de andares e o andar atual projetado como luz no
+  chão na frente (ex.: "T" de térreo), seguindo o modelo das janelas.
+- **NPC ascensorista** de plantão na frente do elevador: mesma
+  aparência de um agente, vestido de ascensorista, mas não é agente —
+  não recebe ordens nem gasta plano. Nome definido na instalação
+  (exemplo fictício no modelo). Clicar nele ou na silhueta abre o
+  **menu de andares**.
+- **Mecânica de novo andar**: o menu lista os andares existentes
+  (térreo como atual) e "Criar novo andar"; o dono descreve o foco e
+  o pedido cai na **fila de aprovação** — nada é construído antes de
+  aprovado. Aprovado, o layout nasce do tema descrito, em etapas.
+- **Regras dos andares**: chefe fica no térreo e cada andar novo ganha
+  representante robótico dele (totem com monitor); perguntar o andar
+  antes de criar agente novo; pet do térreo não usa elevador e cada
+  andar tem pet pequeno próprio; TVs ficam no andar principal (andar
+  novo só com TV se fizer sentido); manutenção por andar; uma só fila
+  de aprovação/balcão com etiqueta do andar de origem.
+- Especificação completa em `docs/elevator-and-floors.md`, registrada
+  também em `docs/layout.md`, `docs/README.md`,
+  `template/office-spec.md`, README (seção Versões) e
+  `config/office.example.json` (bloco `elevator`, versão `1.1-beta`).
+- Quem instala pela v1.1-beta já nasce com o elevador (térreo como
+  único andar); quem está na v1.0 adota por lista de diferenças
+  aprovada. Só dados fictícios, nenhum dado pessoal.
+
+## v1.0 — Versão estável marcada (genérico)
+
+- O estado do modelo até aqui (escritório de um andar: salas, TVs de
+  monitoramento, balcão/chat de ordens, fila por agente com vigia,
+  caixa de entregas que abre/baixa de verdade, fila de atenção,
+  plaquinha de ação atual, iluminação noturna com luar, galeria de
+  ilustrações, prints anonimizados e barra do topo com versão no
+  canto esquerdo e relógio no direito) fica marcado como **v1.0**, a
+  versão estável de referência, nas tags/releases do repositório.
+
 ## Barra do topo: versão, relógio e botão das TVs (genérico)
 
 - **Versão no canto superior esquerdo** do frame do escritório e

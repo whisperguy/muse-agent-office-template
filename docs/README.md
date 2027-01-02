@@ -29,6 +29,7 @@ Todos os nomes e números são fictícios.
 | --- | --- |
 | [`agents.md`](agents.md) | Papéis genéricos da equipe e como configurar. |
 | [`layout.md`](layout.md) | Salas, móveis, iluminação diurna/noturna e animações. |
+| [`elevator-and-floors.md`](elevator-and-floors.md) | Elevador (silhueta mínima), ascensorista, menu de andares e mecânica de novo andar com aprovação (v1.1-beta). |
 | [`monitoring-tvs.md`](monitoring-tvs.md) | TVs de uso do plano e de espaço livre. |
 | [`skills-bookshelf.md`](skills-bookshelf.md) | Estante de skills e agente de aprendizado (máx. 1 proposta/dia, com aprovação). |
 | [`optional-modules.md`](optional-modules.md) | Módulos opcionais, todos desligados por padrão. |

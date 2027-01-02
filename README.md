@@ -105,8 +105,32 @@ numa cena pixel art, em vez de uma lista de logs.
   certo por aqui"; e **plaquinha de ação atual na mesa** só com passo
   real registrado no diário, nunca inventada
   ([`docs/attention-queue.md`](docs/attention-queue.md)).
+- **Elevador com ascensorista e sistema de andares (v1.1-beta)**: na
+  parede lateral, silhueta mínima (vão escuro, fresta dourada de luz,
+  luzinha do painel e andar projetado como luz no chão), NPC
+  ascensorista de plantão e menu de andares ao clicar nele ou na
+  silhueta. Pedir andar novo cai na fila de aprovação — nada é
+  construído antes de o dono aprovar
+  ([`docs/elevator-and-floors.md`](docs/elevator-and-floors.md)).
 - **Módulos opcionais desligados** por padrão
   ([`docs/optional-modules.md`](docs/optional-modules.md)).
+
+## Versões
+
+- **v1.0 (estável)** — o escritório completo de um andar só: salas,
+  TVs, balcão, fila por agente, caixa de entregas, fila de atenção,
+  iluminação noturna e barra do topo com versão/relógio. É a versão
+  marcada como estável, rodando bem em PC e celular.
+- **v1.1-beta** — tudo da v1.0 **mais o elevador**: silhueta mínima na
+  parede lateral, NPC ascensorista, menu de andares e a mecânica de
+  pedir um novo andar (descrição do dono → fila de aprovação → obra
+  só depois de aprovado). Beta porque a expansão por andares ainda
+  está amadurecendo; o térreo funciona igual ao da v1.0.
+
+Quem instala escolhe a versão: a v1.1-beta já nasce com o elevador; a
+v1.0 é só o térreo e pode adotar o elevador depois, por lista de
+diferenças aprovada. As versões ficam marcadas nas
+**tags/releases** deste repositório (`v1.0` e `v1.1-beta`).
 
 ## Veja o escritório em ação (ilustrações genéricas)
 
@@ -229,6 +253,7 @@ A lista completa, agrupada por assunto, está em
 - **Equipe e ambiente:** [`docs/agents.md`](docs/agents.md) ·
   [`docs/layout.md`](docs/layout.md) ·
   [`docs/monitoring-tvs.md`](docs/monitoring-tvs.md) ·
+  [`docs/elevator-and-floors.md`](docs/elevator-and-floors.md) ·
   [`docs/skills-bookshelf.md`](docs/skills-bookshelf.md) ·
   [`docs/maintenance-mode.md`](docs/maintenance-mode.md) ·
   [`docs/optional-modules.md`](docs/optional-modules.md)

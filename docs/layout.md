@@ -100,3 +100,17 @@ vem da configuração da própria instalação.
   dentro do escritório em vez de link simples que o PC ignora e o
   celular recusa; Baixar busca o arquivo, força o download com o nome
   certo e avisa na tela se falhar (ver `delivery-box.md`).
+
+- **Elevador e andares (v1.1-beta)** — na parede lateral, silhueta
+  mínima vista de cima: vão escuro embutido, fresta dourada de luz na
+  borda da porta, luzinha do painel de andares e o andar atual
+  projetado como luz no chão na frente (ex.: "T"), no modelo das
+  janelas e sem roubar mesa/passagem. NPC ascensorista de plantão na
+  frente (aparência de agente, uniforme de ascensorista, não é agente
+  e não recebe ordens; nome definido na instalação). Clicar nele ou
+  na silhueta abre o menu de andares: andares existentes (térreo como
+  atual) + "Criar novo andar", cujo pedido — com a descrição do foco
+  feita pelo dono — cai na fila de aprovação e só vira obra depois de
+  aprovado. Regras completas (chefe no térreo, representante robótico
+  por andar, pet por andar, TVs no principal, manutenção por andar,
+  fila única com etiqueta) em `elevator-and-floors.md`.

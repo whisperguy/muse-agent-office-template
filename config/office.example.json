@@ -122,5 +122,24 @@
     "disappearsWhenDone": true,
     "neverInventedNoFillerText": true,
     "noFlickerOnChange": true
+  },
+  "version": "1.1-beta",
+  "elevator": {
+    "sinceVersion": "1.1-beta",
+    "minimalSilhouetteOnSideWall": true,
+    "darkShaftGoldenLightSlitPanelLightFloorProjection": true,
+    "attendantNpcNotAnAgent": true,
+    "attendantNameDefinedAtInstallExample": "Otávio (exemplo fictício)",
+    "clickAttendantOrSilhouetteOpensFloorMenu": true,
+    "groundFloorIsCurrentAtInstall": true,
+    "newFloorRequestGoesToApprovalQueue": true,
+    "nothingBuiltBeforeOwnerApproval": true,
+    "chiefStaysOnGroundFloor": true,
+    "roboticChiefRepresentativePerNewFloor": true,
+    "askFloorBeforeCreatingNewAgent": true,
+    "smallPetPerFloorGroundPetStaysDownstairs": true,
+    "monitoringTvsStayOnMainFloorUnlessThemeNeeds": true,
+    "maintenanceSignPerFloor": true,
+    "singleApprovalQueueAndOrderDeskWithFloorLabel": true
   }
 }

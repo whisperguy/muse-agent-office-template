@@ -74,6 +74,18 @@ Aplique esta especificação no assistente de quem instalar:
   Baixar busca o arquivo, força download com nome certo e avisa na
   tela se falhar — nunca botão mudo (ver `docs/delivery-box.md`).
 
+- Elevador com ascensorista e andares (v1.1-beta): silhueta mínima na
+  parede lateral (vão escuro, fresta dourada, luz do painel, andar
+  projetado como luz no chão), NPC ascensorista clicável (não é
+  agente, nome definido na instalação) e menu de andares; pedir andar
+  novo exige descrição do foco pelo dono e aprovação na fila antes de
+  qualquer obra. Chefe no térreo, representante robótico por andar,
+  pet pequeno por andar, TVs no principal, manutenção por andar e
+  fila de aprovação única com etiqueta do andar (ver
+  `docs/elevator-and-floors.md`). Instalação pela v1.1-beta já nasce
+  com elevador e térreo como único andar; da v1.0, só por lista de
+  diferenças aprovada.
+
 ## Fluxo de instalação (obrigatório ao aplicar o modelo)
 
 Detalhe em `docs/installation.md`. Quem manda é o usuário do MUSE que
